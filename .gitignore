@@ -23,6 +23,11 @@
 # misc
 .DS_Store
 *.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+*.log
 
 # debug
 npm-debug.log*
@@ -46,3 +51,16 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+node_modules/
+dist/
+coverage/
+.swiftpm/
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.env.*
+!.env.example
+.local/

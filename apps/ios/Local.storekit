@@ -1,0 +1,66 @@
+{
+  "identifier": "36BA8AE5-60A1-4784-8BA2-C870F3D772F6",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21442313",
+      "localizations": [],
+      "name": "LIVORA",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "93514012",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Premium monthly membership",
+              "displayName": "Premium",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "app.livora.premium.month",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Premium",
+          "subscriptionGroupID": "21442313",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "9.99",
+          "familyShareable": true,
+          "groupNumber": 1,
+          "internalID": "93514013",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Family monthly membership",
+              "displayName": "Family",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "app.livora.family.month",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Family",
+          "subscriptionGroupID": "21442313",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

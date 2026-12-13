@@ -1,0 +1,126 @@
+name: Backend
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths: ['backend/**', '.railway/**', '.github/workflows/backend.yml', 'Dockerfile', '.dockerignore', 'infrastructure/test-railway.sh']
+  workflow_dispatch:
+    inputs:
+      environment:
+        type: choice
+        options: [staging, production]
+        required: true
+      operation:
+        type: choice
+        options: [plan, apply, deploy]
+        default: plan
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: livora_test
+          POSTGRES_USER: livora
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ['127.0.0.1:5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U livora -d livora_test"
+          --health-interval 5s --health-timeout 3s --health-retries 15
+    env:
+      NODE_ENV: test
+      DATABASE_URL: postgresql://livora@127.0.0.1:5432/livora_test
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm run generate && npx prisma validate
+      - run: npm run typecheck && npm run lint
+      - run: npm test
+      - run: npm run build
+      - name: Apply migrations twice and check schema drift
+        run: |
+          npm run migrate
+          npm run migrate
+          npx prisma migrate status
+          npx prisma migrate diff --from-config-datasource --to-schema prisma/schema.prisma --exit-code
+      - name: Verify idempotent seed
+        run: |
+          export JWT_ACCESS_SECRET="$(openssl rand -hex 32)"
+          export JWT_REFRESH_SECRET="$(openssl rand -hex 32)"
+          npm run seed
+          npm run seed
+      - run: npm run test:e2e
+      - name: Check Railway definitions
+        working-directory: .railway
+        run: npm ci && npm run check && npm test
+      - name: Boot the release container twice against disposable PostgreSQL
+        working-directory: .
+        run: sh infrastructure/test-railway.sh
+
+  # Only for separate CLI-managed projects. The connected service deploys from GitHub.
+  railway:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.RAILWAY_MANUAL_DEPLOY == 'true'
+    needs: validate
+    environment: ${{ inputs.environment }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: livora-railway-${{ inputs.environment }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Install infrastructure tools
+        run: |
+          npm ci --prefix .railway
+          npm install --global @railway/cli@5.81.1
+      - name: Preview the target environment with redacted values
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: railway config plan --out "$RUNNER_TEMP/livora-plan.json"
+      - name: Apply the pinned plan with destructive changes disabled
+        if: inputs.operation == 'apply'
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: railway config apply --plan "$RUNNER_TEMP/livora-plan.json" --yes
+      - name: Deploy only the API, after infrastructure approval
+        if: inputs.operation == 'deploy'
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: |
+          railway config plan --detailed-exit-code
+          railway up backend --path-as-root --service livora-api --ci
+      - name: Provision an HTTPS API domain if absent and verify readiness
+        if: inputs.operation == 'deploy'
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+        run: |
+          domains="$(railway domain list --service livora-api --json)"
+          domain="$(printf '%s' "$domains" | jq -r '[.. | strings | select(test("^[a-z0-9-]+[.]up[.]railway[.]app$"))][0] // empty')"
+          if [[ -z "$domain" ]]; then
+            railway domain --service livora-api --json > "$RUNNER_TEMP/new-domain.json"
+            domain="$(railway domain list --service livora-api --json | jq -er '[.. | strings | select(test("^[a-z0-9-]+[.]up[.]railway[.]app$"))][0]')"
+          fi
+          curl --proto '=https' --retry 10 --retry-delay 5 --retry-all-errors --max-time 10 --fail --silent --show-error "https://$domain/api/v1/health/ready" | jq -e '.status == "ready"'
+          echo "API ready at https://$domain" >> "$GITHUB_STEP_SUMMARY"

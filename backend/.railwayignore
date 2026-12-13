@@ -1,0 +1,10 @@
+.local
+.env
+.env.*
+node_modules
+dist
+coverage
+test
+*.log
+*.pem
+*.tsbuildinfo

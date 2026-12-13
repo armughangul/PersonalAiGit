@@ -1,0 +1,1207 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04B03D636815913D16E8F8FC /* Auth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDEEC46101A94F74B44DEA8 /* Auth.swift */; };
+		079B38B9C124F17EC813FD29 /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A016059D53FED8C2EA10F8E9 /* InsightsView.swift */; };
+		0B1783A2F6995F910B5DBB61 /* LivoraWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84B089585047CA3061B97E5 /* LivoraWidgets.swift */; };
+		10F65C6ED68ACB1A53CC2614 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAFC68D3622355E31815A00 /* SharedSnapshot.swift */; };
+		13314FD7FF2D95E49BFC5EBC /* FocusAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9A32DE3BC41D1DE3A43F47B /* FocusAttributes.swift */; };
+		1744706A0DD380E81A1836EE /* PlannerQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C4BF2693A86135E5DD482CB /* PlannerQuery.swift */; };
+		1955E19367C1F565F422AFD7 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8E7F85E38DD663EF46806AE /* HapticManager.swift */; };
+		1B6FC6C1915E5EC94C81CA05 /* Formula.xlsx in Resources */ = {isa = PBXBuildFile; fileRef = 6E298367802D1F60BA16DBC4 /* Formula.xlsx */; };
+		214DF942B209903592DCFDA0 /* Workbook.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C8F284872F14004128F530 /* Workbook.swift */; };
+		29C05873BF1413BC29369DDB /* Watch.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 44536A3D5F9057BE8B8834A6 /* Watch.xcassets */; };
+		2A4BF5F1C922EE8489B13DC5 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818DD7B170774DA9F21D98D7 /* App.swift */; };
+		2BFAB914A98A5F09B8031D15 /* SharedSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AAFC68D3622355E31815A00 /* SharedSnapshot.swift */; };
+		2EC22DE72DDC57BAFF4B5608 /* FinancialAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6F2BC54BDEF7A1E0DA82B11 /* FinancialAnalysis.swift */; };
+		3075692FC12D674E6C729260 /* WidgetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7173BDF17F0056C20323CF30 /* WidgetState.swift */; };
+		30898FD074854710F733618E /* Wellness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AAB4D431C3DE55C8751A3CF /* Wellness.swift */; };
+		31492EE90B4F0FFCADA83578 /* Habits.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8C8EA56C17F88AB5869525A /* Habits.swift */; };
+		3DD5E03E78E5026F63F06C55 /* LifeAlertPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2DB4859B3622350EA72EA /* LifeAlertPlan.swift */; };
+		3DE88FA2F311CF537F740C43 /* Climate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3719CD0D4C6E6D2737D3D6 /* Climate.swift */; };
+		43653EF8F3E7C315E104A6B4 /* DemoFinance.swift in Sources */ = {isa = PBXBuildFile; fileRef = E696497ABAD79E3542DD12EA /* DemoFinance.swift */; };
+		44D77939FCC8A75BABD4B058 /* Repository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC659F9817D93101DF3A6AA8 /* Repository.swift */; };
+		471D94B5BCA1EDF17094D770 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 42666AD78D87BC31F3B1F219 /* LaunchScreen.storyboard */; };
+		4B3BE2EFF120FD1037BBB11E /* LifestyleInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E190B81C117DCA4D2FEC90C9 /* LifestyleInsightsView.swift */; };
+		4E1A173FEBB7624F59678210 /* MembershipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FD94DF7743290A446BEEEFE /* MembershipTests.swift */; };
+		4F9393483DE82DF04B8A62DD /* FocusWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F463DC067BD9CB2B4B50B2F2 /* FocusWidget.swift */; };
+		5CB538E1EED980F827B7CA29 /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CF919CA65024360F7F64BF7 /* CoreTests.swift */; };
+		6554B176E36315A81791D614 /* Livora.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDFFB95F04D37F92E062C819 /* Livora.swift */; };
+		66844E6538C7B67FE3F924F7 /* Atmosphere.swift in Sources */ = {isa = PBXBuildFile; fileRef = A54E1D6C3AB6F178796B0C6E /* Atmosphere.swift */; };
+		6B99CD144B3B82DB24197B5E /* Elio.swift in Sources */ = {isa = PBXBuildFile; fileRef = D453CBC13E8B47242CCFB7E2 /* Elio.swift */; };
+		6BC6C6859218D882FDF87334 /* Focus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7041345D06F699D58D49E785 /* Focus.swift */; };
+		6BE4D6D59FE9FB387567FAD7 /* LIVORAWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2C684079D447E61ABFBE8AD1 /* LIVORAWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6EA0F742CFCE9D8E344CA9D7 /* Ledger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1191706B290BEDAF639F1698 /* Ledger.swift */; };
+		7B2528290F8ABB4136F615CC /* FocusAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9A32DE3BC41D1DE3A43F47B /* FocusAttributes.swift */; };
+		7F6B0201253D731D8E388DEA /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E0C8A663C60B8691878A5217 /* Localizable.xcstrings */; };
+		864548868CC4C12EB80DAA25 /* Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = F17DB301FB7A2CCBB5A2408F /* Assistant.swift */; };
+		8C0F0907C0803796E882A311 /* InvestmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7872EABE99AFC4F85A8C5185 /* InvestmentView.swift */; };
+		93CC8EF7E83B52EA61A91992 /* WidgetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7173BDF17F0056C20323CF30 /* WidgetState.swift */; };
+		94181EAA6C328A653E9825EC /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A162445DE44B580C200CF832 /* SoundManager.swift */; };
+		9573DB9E8C6777E3C5DBDDD2 /* HealthReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7D729802FB82F9A68958279 /* HealthReader.swift */; };
+		95ABA9A00AD97DC3B3DB7F51 /* Lifestyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EE4C041F1A8B9D4DA0E20A4 /* Lifestyle.swift */; };
+		989397D0049A0EAA8F2ADD7E /* Life.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A33B708FEB6F4D52ED1E29 /* Life.swift */; };
+		992F58E2FC8DEC3528BC1612 /* Local.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 983E5DA627EB4300570178CB /* Local.storekit */; };
+		9CA94921477D2E54FAFCF26B /* RecordDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA081D073A7CD37D01C9DB6C /* RecordDetail.swift */; };
+		9F16B732CCBD5C6FA932674D /* ContinuityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26D522EC0625A23937F65884 /* ContinuityTests.swift */; };
+		AA58FDCB9102DE58AD6A0B35 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC8011435A0478F7BD7852DB /* Store.swift */; };
+		ACDBBA71A157517EB6D6ED4F /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE65A7D20B8D775A8AFA117 /* Profile.swift */; };
+		AD38B94A281666B0F9118969 /* Smoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5A4F8D10C9C4046CF852331 /* Smoke.swift */; };
+		B07898E51FA5A9AE3F5EF861 /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B2A0C10CC302156B4839B9 /* Import.swift */; };
+		B1E347B254889AFD254E4BFA /* LifeEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A906E9842BBEE58A6EBC5C90 /* LifeEditor.swift */; };
+		B4FADC49B23E18CCDBCDA4BE /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AD995EB45EA70E0E71A8441 /* Preferences.swift */; };
+		BAAAC14E4AFBB90262358DC6 /* LifeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FD7A18E913A47F3D7D981D9 /* LifeTests.swift */; };
+		BB5E379B2FFAC95B4E415CD1 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD3D0C4CB1D3CCE2EF7023 /* Settings.swift */; };
+		C2F9A911DA811399A631CF93 /* Categories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808F45AAEFE2FEF9F79BD03F /* Categories.swift */; };
+		C34DAF57235F5A58858C522A /* Planner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5B228E9F3367770797F6D86 /* Planner.swift */; };
+		C4A4713F6776251561D71B60 /* EntryEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D9C21227EF7ABF41A29E20 /* EntryEditor.swift */; };
+		CD7210981D63721991780226 /* Today.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B4760C61E3577E0BB095F7 /* Today.swift */; };
+		CF5985143FC8EF0A24A1F5BD /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CAB133851BF0D4E15B5207A /* Entry.swift */; };
+		D16CB94A4DBD60D11C614D91 /* LifeAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B8CE850FCF53517A6776D5E /* LifeAlerts.swift */; };
+		D2BB6A5EA5FB72799ADB9824 /* FinanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EF9E267934C0F91D3BDEF1D /* FinanceTests.swift */; };
+		D5274AC0904F26CAD7ECBC53 /* FinanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE5224361A4F306FDB91B5AE /* FinanceView.swift */; };
+		D67950682AA3B355026DB7DD /* Integration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3566FA1BBE3864F824AEA3A /* Integration.swift */; };
+		D6F8E81AF35B78166A372734 /* AmbientAudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED2DE326FCCF1D27C8594485 /* AmbientAudioManager.swift */; };
+		D80C726CA8B2F718772136C0 /* PlanningViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217AFDC9EF17C0F96B485D3E /* PlanningViews.swift */; };
+		DB095450ADAF97406F6E6A25 /* WidgetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7173BDF17F0056C20323CF30 /* WidgetState.swift */; };
+		DB35C1B582981E4D7E02AD19 /* Statement.xlsx in Resources */ = {isa = PBXBuildFile; fileRef = 1125AFCA9DCE5617F58DA781 /* Statement.xlsx */; };
+		DB934E8FF0DFCD50227BCE35 /* DeviceChecks.swift in Sources */ = {isa = PBXBuildFile; fileRef = A931015DFEDAD05503DB04D4 /* DeviceChecks.swift */; };
+		DF66706B6E568CD9274CA554 /* InteractionFeedbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B64E66AFDE0CA072AF12002 /* InteractionFeedbackManager.swift */; };
+		E1437832D67057A824BE8C1F /* Network.swift in Sources */ = {isa = PBXBuildFile; fileRef = 419BA495EFC180635DA88FD4 /* Network.swift */; };
+		EA4BEC9EA840E74B08E1EAB5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0A9222488F8FD8078BC1408C /* PrivacyInfo.xcprivacy */; };
+		FD277B238FE937BCC8C5490A /* WidgetActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7805167DC15C23993B65B4 /* WidgetActions.swift */; };
+		FD5B76FE1DE3C36320A92A51 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CC05B9FEC54F36D307665402 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9D8987C1A5B6DEAF014C5F3E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7039EF7A0FE7E99044DA1DBC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE239CEE0D3D09BC9288163C;
+			remoteInfo = LIVORA;
+		};
+		BEC7FB25924812CCBCC987FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7039EF7A0FE7E99044DA1DBC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE239CEE0D3D09BC9288163C;
+			remoteInfo = LIVORA;
+		};
+		C37FDE5A3BEFBAAC8568A3ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7039EF7A0FE7E99044DA1DBC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B26C46A744D9D50D52611042;
+			remoteInfo = LIVORAWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BF0A0109A648AE372F46D68B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6BE4D6D59FE9FB387567FAD7 /* LIVORAWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		011B9932C924DFDF8EB0E031 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0A9222488F8FD8078BC1408C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0AA122217B861D235C048FB8 /* Widgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widgets.entitlements; sourceTree = "<group>"; };
+		0B67B9F3B940FFA1B4186302 /* LIVORATests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LIVORATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0EE4C041F1A8B9D4DA0E20A4 /* Lifestyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lifestyle.swift; sourceTree = "<group>"; };
+		0EF9E267934C0F91D3BDEF1D /* FinanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceTests.swift; sourceTree = "<group>"; };
+		1125AFCA9DCE5617F58DA781 /* Statement.xlsx */ = {isa = PBXFileReference; path = Statement.xlsx; sourceTree = "<group>"; };
+		1191706B290BEDAF639F1698 /* Ledger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ledger.swift; sourceTree = "<group>"; };
+		17B2A0C10CC302156B4839B9 /* Import.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Import.swift; sourceTree = "<group>"; };
+		1AD5126AE1D999343B4094F6 /* LIVORA.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LIVORA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		217AFDC9EF17C0F96B485D3E /* PlanningViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanningViews.swift; sourceTree = "<group>"; };
+		22FD3D0C4CB1D3CCE2EF7023 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		26D522EC0625A23937F65884 /* ContinuityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinuityTests.swift; sourceTree = "<group>"; };
+		29BACBC5538BE03559AF090D /* LIVORA.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LIVORA.entitlements; sourceTree = "<group>"; };
+		2B64E66AFDE0CA072AF12002 /* InteractionFeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionFeedbackManager.swift; sourceTree = "<group>"; };
+		2C684079D447E61ABFBE8AD1 /* LIVORAWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LIVORAWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AAFC68D3622355E31815A00 /* SharedSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSnapshot.swift; sourceTree = "<group>"; };
+		3FD7A18E913A47F3D7D981D9 /* LifeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTests.swift; sourceTree = "<group>"; };
+		4049880964B4207DEADF133C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		419BA495EFC180635DA88FD4 /* Network.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Network.swift; sourceTree = "<group>"; };
+		42666AD78D87BC31F3B1F219 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		44536A3D5F9057BE8B8834A6 /* Watch.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Watch.xcassets; sourceTree = "<group>"; };
+		5B8CE850FCF53517A6776D5E /* LifeAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeAlerts.swift; sourceTree = "<group>"; };
+		6C4BF2693A86135E5DD482CB /* PlannerQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerQuery.swift; sourceTree = "<group>"; };
+		6CF919CA65024360F7F64BF7 /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		6E298367802D1F60BA16DBC4 /* Formula.xlsx */ = {isa = PBXFileReference; path = Formula.xlsx; sourceTree = "<group>"; };
+		6E7805167DC15C23993B65B4 /* WidgetActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetActions.swift; sourceTree = "<group>"; };
+		6FD94DF7743290A446BEEEFE /* MembershipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MembershipTests.swift; sourceTree = "<group>"; };
+		7041345D06F699D58D49E785 /* Focus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus.swift; sourceTree = "<group>"; };
+		7173BDF17F0056C20323CF30 /* WidgetState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetState.swift; sourceTree = "<group>"; };
+		7872EABE99AFC4F85A8C5185 /* InvestmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestmentView.swift; sourceTree = "<group>"; };
+		7CDEEC46101A94F74B44DEA8 /* Auth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Auth.swift; sourceTree = "<group>"; };
+		808F45AAEFE2FEF9F79BD03F /* Categories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Categories.swift; sourceTree = "<group>"; };
+		818DD7B170774DA9F21D98D7 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		8AAB4D431C3DE55C8751A3CF /* Wellness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wellness.swift; sourceTree = "<group>"; };
+		8CAB133851BF0D4E15B5207A /* Entry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		983E5DA627EB4300570178CB /* Local.storekit */ = {isa = PBXFileReference; path = Local.storekit; sourceTree = "<group>"; };
+		9AD995EB45EA70E0E71A8441 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		9F4966FA5E07ADFD094EAE1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A016059D53FED8C2EA10F8E9 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		A162445DE44B580C200CF832 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		A1B4760C61E3577E0BB095F7 /* Today.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Today.swift; sourceTree = "<group>"; };
+		A3566FA1BBE3864F824AEA3A /* Integration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Integration.swift; sourceTree = "<group>"; };
+		A4A33B708FEB6F4D52ED1E29 /* Life.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Life.swift; sourceTree = "<group>"; };
+		A54E1D6C3AB6F178796B0C6E /* Atmosphere.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Atmosphere.swift; sourceTree = "<group>"; };
+		A84B089585047CA3061B97E5 /* LivoraWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivoraWidgets.swift; sourceTree = "<group>"; };
+		A8C8EA56C17F88AB5869525A /* Habits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Habits.swift; sourceTree = "<group>"; };
+		A906E9842BBEE58A6EBC5C90 /* LifeEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeEditor.swift; sourceTree = "<group>"; };
+		A931015DFEDAD05503DB04D4 /* DeviceChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceChecks.swift; sourceTree = "<group>"; };
+		B5B228E9F3367770797F6D86 /* Planner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Planner.swift; sourceTree = "<group>"; };
+		BA081D073A7CD37D01C9DB6C /* RecordDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordDetail.swift; sourceTree = "<group>"; };
+		BC8011435A0478F7BD7852DB /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		BF3719CD0D4C6E6D2737D3D6 /* Climate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Climate.swift; sourceTree = "<group>"; };
+		C5A4F8D10C9C4046CF852331 /* Smoke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Smoke.swift; sourceTree = "<group>"; };
+		C7C8F284872F14004128F530 /* Workbook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workbook.swift; sourceTree = "<group>"; };
+		CBE65A7D20B8D775A8AFA117 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		CC05B9FEC54F36D307665402 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CDFFB95F04D37F92E062C819 /* Livora.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Livora.swift; sourceTree = "<group>"; };
+		D453CBC13E8B47242CCFB7E2 /* Elio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Elio.swift; sourceTree = "<group>"; };
+		D644237BA19A1CB0A1550464 /* LIVORAWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LIVORAWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9A32DE3BC41D1DE3A43F47B /* FocusAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusAttributes.swift; sourceTree = "<group>"; };
+		E0C8A663C60B8691878A5217 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		E0D9C21227EF7ABF41A29E20 /* EntryEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryEditor.swift; sourceTree = "<group>"; };
+		E190B81C117DCA4D2FEC90C9 /* LifestyleInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifestyleInsightsView.swift; sourceTree = "<group>"; };
+		E696497ABAD79E3542DD12EA /* DemoFinance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoFinance.swift; sourceTree = "<group>"; };
+		EA994463567406582576520D /* LIVORAUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LIVORAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED2DE326FCCF1D27C8594485 /* AmbientAudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientAudioManager.swift; sourceTree = "<group>"; };
+		EE5224361A4F306FDB91B5AE /* FinanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceView.swift; sourceTree = "<group>"; };
+		F17DB301FB7A2CCBB5A2408F /* Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assistant.swift; sourceTree = "<group>"; };
+		F463DC067BD9CB2B4B50B2F2 /* FocusWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusWidget.swift; sourceTree = "<group>"; };
+		F6E2DB4859B3622350EA72EA /* LifeAlertPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeAlertPlan.swift; sourceTree = "<group>"; };
+		F6F2BC54BDEF7A1E0DA82B11 /* FinancialAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinancialAnalysis.swift; sourceTree = "<group>"; };
+		F7D729802FB82F9A68958279 /* HealthReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthReader.swift; sourceTree = "<group>"; };
+		F8E7F85E38DD663EF46806AE /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		FC659F9817D93101DF3A6AA8 /* Repository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repository.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1B8C3B8FE516EF966CB931AC /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				D9A32DE3BC41D1DE3A43F47B /* FocusAttributes.swift */,
+				3AAFC68D3622355E31815A00 /* SharedSnapshot.swift */,
+				7173BDF17F0056C20323CF30 /* WidgetState.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		2040EFDF2E46766A8F8ADD1B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				8CAB133851BF0D4E15B5207A /* Entry.swift */,
+				419BA495EFC180635DA88FD4 /* Network.swift */,
+				FC659F9817D93101DF3A6AA8 /* Repository.swift */,
+				BC8011435A0478F7BD7852DB /* Store.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2680B75D5EA36C0BD7E890F2 = {
+			isa = PBXGroup;
+			children = (
+				983E5DA627EB4300570178CB /* Local.storekit */,
+				AB71280F6DE3FDAC134E3DE3 /* LIVORA */,
+				F186AD2603AFB268108495E2 /* LIVORATests */,
+				672D9AE70B1F700BE3ED1F3A /* LIVORAUITests */,
+				C45DA63DB05E956EC5399FBC /* LIVORAWatch */,
+				66527F4048928380BA08B8BA /* LIVORAWidgets */,
+				1B8C3B8FE516EF966CB931AC /* Shared */,
+				EF46E28DDD0F256A93FC05FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		44379099C74720442BDBD0D4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				ED2DE326FCCF1D27C8594485 /* AmbientAudioManager.swift */,
+				F17DB301FB7A2CCBB5A2408F /* Assistant.swift */,
+				F8E7F85E38DD663EF46806AE /* HapticManager.swift */,
+				A3566FA1BBE3864F824AEA3A /* Integration.swift */,
+				2B64E66AFDE0CA072AF12002 /* InteractionFeedbackManager.swift */,
+				A162445DE44B580C200CF832 /* SoundManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		518F3287CE52DDB564830BE5 /* Finance */ = {
+			isa = PBXGroup;
+			children = (
+				E696497ABAD79E3542DD12EA /* DemoFinance.swift */,
+				E0D9C21227EF7ABF41A29E20 /* EntryEditor.swift */,
+				EE5224361A4F306FDB91B5AE /* FinanceView.swift */,
+				F6F2BC54BDEF7A1E0DA82B11 /* FinancialAnalysis.swift */,
+				A016059D53FED8C2EA10F8E9 /* InsightsView.swift */,
+				7872EABE99AFC4F85A8C5185 /* InvestmentView.swift */,
+				1191706B290BEDAF639F1698 /* Ledger.swift */,
+				217AFDC9EF17C0F96B485D3E /* PlanningViews.swift */,
+				BA081D073A7CD37D01C9DB6C /* RecordDetail.swift */,
+			);
+			path = Finance;
+			sourceTree = "<group>";
+		};
+		5DC2E89BE41BAA8129D99ED0 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				7CDEEC46101A94F74B44DEA8 /* Auth.swift */,
+				808F45AAEFE2FEF9F79BD03F /* Categories.swift */,
+				D453CBC13E8B47242CCFB7E2 /* Elio.swift */,
+				17B2A0C10CC302156B4839B9 /* Import.swift */,
+				9AD995EB45EA70E0E71A8441 /* Preferences.swift */,
+				CBE65A7D20B8D775A8AFA117 /* Profile.swift */,
+				22FD3D0C4CB1D3CCE2EF7023 /* Settings.swift */,
+				A1B4760C61E3577E0BB095F7 /* Today.swift */,
+				C7C8F284872F14004128F530 /* Workbook.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		66527F4048928380BA08B8BA /* LIVORAWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				F463DC067BD9CB2B4B50B2F2 /* FocusWidget.swift */,
+				4049880964B4207DEADF133C /* Info.plist */,
+				A84B089585047CA3061B97E5 /* LivoraWidgets.swift */,
+				0AA122217B861D235C048FB8 /* Widgets.entitlements */,
+			);
+			path = LIVORAWidgets;
+			sourceTree = "<group>";
+		};
+		672D9AE70B1F700BE3ED1F3A /* LIVORAUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C5A4F8D10C9C4046CF852331 /* Smoke.swift */,
+			);
+			path = LIVORAUITests;
+			sourceTree = "<group>";
+		};
+		98020D4485AC5270218E4DB2 /* Life */ = {
+			isa = PBXGroup;
+			children = (
+				7041345D06F699D58D49E785 /* Focus.swift */,
+				A8C8EA56C17F88AB5869525A /* Habits.swift */,
+				F7D729802FB82F9A68958279 /* HealthReader.swift */,
+				A4A33B708FEB6F4D52ED1E29 /* Life.swift */,
+				F6E2DB4859B3622350EA72EA /* LifeAlertPlan.swift */,
+				5B8CE850FCF53517A6776D5E /* LifeAlerts.swift */,
+				A906E9842BBEE58A6EBC5C90 /* LifeEditor.swift */,
+				0EE4C041F1A8B9D4DA0E20A4 /* Lifestyle.swift */,
+				E190B81C117DCA4D2FEC90C9 /* LifestyleInsightsView.swift */,
+				B5B228E9F3367770797F6D86 /* Planner.swift */,
+				6C4BF2693A86135E5DD482CB /* PlannerQuery.swift */,
+				8AAB4D431C3DE55C8751A3CF /* Wellness.swift */,
+				6E7805167DC15C23993B65B4 /* WidgetActions.swift */,
+			);
+			path = Life;
+			sourceTree = "<group>";
+		};
+		A523F3FE84D09086F7CF8123 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				44536A3D5F9057BE8B8834A6 /* Watch.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AB71280F6DE3FDAC134E3DE3 /* LIVORA */ = {
+			isa = PBXGroup;
+			children = (
+				9F4966FA5E07ADFD094EAE1C /* Info.plist */,
+				29BACBC5538BE03559AF090D /* LIVORA.entitlements */,
+				AC4B62D32D38EAEEFFF8EE80 /* Application */,
+				2040EFDF2E46766A8F8ADD1B /* Core */,
+				DD33FB96D787F77EB2EB52A3 /* DesignSystem */,
+				5DC2E89BE41BAA8129D99ED0 /* Features */,
+				518F3287CE52DDB564830BE5 /* Finance */,
+				98020D4485AC5270218E4DB2 /* Life */,
+				F5B591F33EA1A2349FD70C44 /* Resources */,
+				44379099C74720442BDBD0D4 /* Services */,
+			);
+			path = LIVORA;
+			sourceTree = "<group>";
+		};
+		AC4B62D32D38EAEEFFF8EE80 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				A931015DFEDAD05503DB04D4 /* DeviceChecks.swift */,
+				CDFFB95F04D37F92E062C819 /* Livora.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		C45DA63DB05E956EC5399FBC /* LIVORAWatch */ = {
+			isa = PBXGroup;
+			children = (
+				818DD7B170774DA9F21D98D7 /* App.swift */,
+				011B9932C924DFDF8EB0E031 /* Info.plist */,
+				A523F3FE84D09086F7CF8123 /* Resources */,
+			);
+			path = LIVORAWatch;
+			sourceTree = "<group>";
+		};
+		DD33FB96D787F77EB2EB52A3 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				A54E1D6C3AB6F178796B0C6E /* Atmosphere.swift */,
+				BF3719CD0D4C6E6D2737D3D6 /* Climate.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		EF46E28DDD0F256A93FC05FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1AD5126AE1D999343B4094F6 /* LIVORA.app */,
+				0B67B9F3B940FFA1B4186302 /* LIVORATests.xctest */,
+				EA994463567406582576520D /* LIVORAUITests.xctest */,
+				D644237BA19A1CB0A1550464 /* LIVORAWatch.app */,
+				2C684079D447E61ABFBE8AD1 /* LIVORAWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F186AD2603AFB268108495E2 /* LIVORATests */ = {
+			isa = PBXGroup;
+			children = (
+				26D522EC0625A23937F65884 /* ContinuityTests.swift */,
+				6CF919CA65024360F7F64BF7 /* CoreTests.swift */,
+				0EF9E267934C0F91D3BDEF1D /* FinanceTests.swift */,
+				6E298367802D1F60BA16DBC4 /* Formula.xlsx */,
+				3FD7A18E913A47F3D7D981D9 /* LifeTests.swift */,
+				6FD94DF7743290A446BEEEFE /* MembershipTests.swift */,
+				1125AFCA9DCE5617F58DA781 /* Statement.xlsx */,
+			);
+			path = LIVORATests;
+			sourceTree = "<group>";
+		};
+		F5B591F33EA1A2349FD70C44 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CC05B9FEC54F36D307665402 /* Assets.xcassets */,
+				42666AD78D87BC31F3B1F219 /* LaunchScreen.storyboard */,
+				E0C8A663C60B8691878A5217 /* Localizable.xcstrings */,
+				0A9222488F8FD8078BC1408C /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		099597ED2374106C605C2626 /* LIVORATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE24B0590606AABD7EE9EDBF /* Build configuration list for PBXNativeTarget "LIVORATests" */;
+			buildPhases = (
+				E7CE0035B556A27B68B18BBD /* Sources */,
+				F1B2002D542965F61FAB4DDD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				95DC2FAA160DCD82DF22ED07 /* PBXTargetDependency */,
+			);
+			name = LIVORATests;
+			packageProductDependencies = (
+			);
+			productName = LIVORATests;
+			productReference = 0B67B9F3B940FFA1B4186302 /* LIVORATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2B26C36D71CC7242A00E5C7E /* LIVORAWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BFE466946F388B8D1F67634 /* Build configuration list for PBXNativeTarget "LIVORAWatch" */;
+			buildPhases = (
+				D6A4ADF4EC402BA1C0F7B543 /* Sources */,
+				307586492396D70835FAC0DE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LIVORAWatch;
+			packageProductDependencies = (
+			);
+			productName = LIVORAWatch;
+			productReference = D644237BA19A1CB0A1550464 /* LIVORAWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		337A0E975379439F58620DF3 /* LIVORAUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7835D765FCEF4B58CFEC9352 /* Build configuration list for PBXNativeTarget "LIVORAUITests" */;
+			buildPhases = (
+				7364D4745D24DE2EBF515A24 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9CAED5D104A864F1BE0140C8 /* PBXTargetDependency */,
+			);
+			name = LIVORAUITests;
+			packageProductDependencies = (
+			);
+			productName = LIVORAUITests;
+			productReference = EA994463567406582576520D /* LIVORAUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B26C46A744D9D50D52611042 /* LIVORAWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5DBD55CEE55391431BFE5E60 /* Build configuration list for PBXNativeTarget "LIVORAWidgets" */;
+			buildPhases = (
+				5DE2594258E84A7B7D75835B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LIVORAWidgets;
+			packageProductDependencies = (
+			);
+			productName = LIVORAWidgets;
+			productReference = 2C684079D447E61ABFBE8AD1 /* LIVORAWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BE239CEE0D3D09BC9288163C /* LIVORA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 027088AA13A9C1714E8D7F63 /* Build configuration list for PBXNativeTarget "LIVORA" */;
+			buildPhases = (
+				11BCAF06496774CB359824B0 /* Sources */,
+				E3956BC5D3E8A9BD9D81E8B6 /* Resources */,
+				BF0A0109A648AE372F46D68B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96A46191B53CA12ECAC96DE6 /* PBXTargetDependency */,
+			);
+			name = LIVORA;
+			packageProductDependencies = (
+			);
+			productName = LIVORA;
+			productReference = 1AD5126AE1D999343B4094F6 /* LIVORA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7039EF7A0FE7E99044DA1DBC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					099597ED2374106C605C2626 = {
+						ProvisioningStyle = Automatic;
+					};
+					2B26C36D71CC7242A00E5C7E = {
+						ProvisioningStyle = Automatic;
+					};
+					337A0E975379439F58620DF3 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = BE239CEE0D3D09BC9288163C;
+					};
+					B26C46A744D9D50D52611042 = {
+						ProvisioningStyle = Automatic;
+					};
+					BE239CEE0D3D09BC9288163C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = BB5BE3750B7B142379340278 /* Build configuration list for PBXProject "LIVORA" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				en,
+				ur,
+			);
+			mainGroup = 2680B75D5EA36C0BD7E890F2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EF46E28DDD0F256A93FC05FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BE239CEE0D3D09BC9288163C /* LIVORA */,
+				B26C46A744D9D50D52611042 /* LIVORAWidgets */,
+				2B26C36D71CC7242A00E5C7E /* LIVORAWatch */,
+				099597ED2374106C605C2626 /* LIVORATests */,
+				337A0E975379439F58620DF3 /* LIVORAUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		307586492396D70835FAC0DE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29C05873BF1413BC29369DDB /* Watch.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3956BC5D3E8A9BD9D81E8B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD5B76FE1DE3C36320A92A51 /* Assets.xcassets in Resources */,
+				471D94B5BCA1EDF17094D770 /* LaunchScreen.storyboard in Resources */,
+				7F6B0201253D731D8E388DEA /* Localizable.xcstrings in Resources */,
+				EA4BEC9EA840E74B08E1EAB5 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1B2002D542965F61FAB4DDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B6FC6C1915E5EC94C81CA05 /* Formula.xlsx in Resources */,
+				992F58E2FC8DEC3528BC1612 /* Local.storekit in Resources */,
+				DB35C1B582981E4D7E02AD19 /* Statement.xlsx in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11BCAF06496774CB359824B0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6F8E81AF35B78166A372734 /* AmbientAudioManager.swift in Sources */,
+				864548868CC4C12EB80DAA25 /* Assistant.swift in Sources */,
+				66844E6538C7B67FE3F924F7 /* Atmosphere.swift in Sources */,
+				04B03D636815913D16E8F8FC /* Auth.swift in Sources */,
+				C2F9A911DA811399A631CF93 /* Categories.swift in Sources */,
+				3DE88FA2F311CF537F740C43 /* Climate.swift in Sources */,
+				43653EF8F3E7C315E104A6B4 /* DemoFinance.swift in Sources */,
+				DB934E8FF0DFCD50227BCE35 /* DeviceChecks.swift in Sources */,
+				6B99CD144B3B82DB24197B5E /* Elio.swift in Sources */,
+				CF5985143FC8EF0A24A1F5BD /* Entry.swift in Sources */,
+				C4A4713F6776251561D71B60 /* EntryEditor.swift in Sources */,
+				D5274AC0904F26CAD7ECBC53 /* FinanceView.swift in Sources */,
+				2EC22DE72DDC57BAFF4B5608 /* FinancialAnalysis.swift in Sources */,
+				6BC6C6859218D882FDF87334 /* Focus.swift in Sources */,
+				13314FD7FF2D95E49BFC5EBC /* FocusAttributes.swift in Sources */,
+				31492EE90B4F0FFCADA83578 /* Habits.swift in Sources */,
+				1955E19367C1F565F422AFD7 /* HapticManager.swift in Sources */,
+				9573DB9E8C6777E3C5DBDDD2 /* HealthReader.swift in Sources */,
+				B07898E51FA5A9AE3F5EF861 /* Import.swift in Sources */,
+				079B38B9C124F17EC813FD29 /* InsightsView.swift in Sources */,
+				D67950682AA3B355026DB7DD /* Integration.swift in Sources */,
+				DF66706B6E568CD9274CA554 /* InteractionFeedbackManager.swift in Sources */,
+				8C0F0907C0803796E882A311 /* InvestmentView.swift in Sources */,
+				6EA0F742CFCE9D8E344CA9D7 /* Ledger.swift in Sources */,
+				989397D0049A0EAA8F2ADD7E /* Life.swift in Sources */,
+				3DD5E03E78E5026F63F06C55 /* LifeAlertPlan.swift in Sources */,
+				D16CB94A4DBD60D11C614D91 /* LifeAlerts.swift in Sources */,
+				B1E347B254889AFD254E4BFA /* LifeEditor.swift in Sources */,
+				95ABA9A00AD97DC3B3DB7F51 /* Lifestyle.swift in Sources */,
+				4B3BE2EFF120FD1037BBB11E /* LifestyleInsightsView.swift in Sources */,
+				6554B176E36315A81791D614 /* Livora.swift in Sources */,
+				E1437832D67057A824BE8C1F /* Network.swift in Sources */,
+				C34DAF57235F5A58858C522A /* Planner.swift in Sources */,
+				1744706A0DD380E81A1836EE /* PlannerQuery.swift in Sources */,
+				D80C726CA8B2F718772136C0 /* PlanningViews.swift in Sources */,
+				B4FADC49B23E18CCDBCDA4BE /* Preferences.swift in Sources */,
+				ACDBBA71A157517EB6D6ED4F /* Profile.swift in Sources */,
+				9CA94921477D2E54FAFCF26B /* RecordDetail.swift in Sources */,
+				44D77939FCC8A75BABD4B058 /* Repository.swift in Sources */,
+				BB5E379B2FFAC95B4E415CD1 /* Settings.swift in Sources */,
+				10F65C6ED68ACB1A53CC2614 /* SharedSnapshot.swift in Sources */,
+				94181EAA6C328A653E9825EC /* SoundManager.swift in Sources */,
+				AA58FDCB9102DE58AD6A0B35 /* Store.swift in Sources */,
+				CD7210981D63721991780226 /* Today.swift in Sources */,
+				30898FD074854710F733618E /* Wellness.swift in Sources */,
+				FD277B238FE937BCC8C5490A /* WidgetActions.swift in Sources */,
+				93CC8EF7E83B52EA61A91992 /* WidgetState.swift in Sources */,
+				214DF942B209903592DCFDA0 /* Workbook.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5DE2594258E84A7B7D75835B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B2528290F8ABB4136F615CC /* FocusAttributes.swift in Sources */,
+				4F9393483DE82DF04B8A62DD /* FocusWidget.swift in Sources */,
+				0B1783A2F6995F910B5DBB61 /* LivoraWidgets.swift in Sources */,
+				2BFAB914A98A5F09B8031D15 /* SharedSnapshot.swift in Sources */,
+				DB095450ADAF97406F6E6A25 /* WidgetState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7364D4745D24DE2EBF515A24 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD38B94A281666B0F9118969 /* Smoke.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6A4ADF4EC402BA1C0F7B543 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A4BF5F1C922EE8489B13DC5 /* App.swift in Sources */,
+				3075692FC12D674E6C729260 /* WidgetState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7CE0035B556A27B68B18BBD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F16B732CCBD5C6FA932674D /* ContinuityTests.swift in Sources */,
+				5CB538E1EED980F827B7CA29 /* CoreTests.swift in Sources */,
+				D2BB6A5EA5FB72799ADB9824 /* FinanceTests.swift in Sources */,
+				BAAAC14E4AFBB90262358DC6 /* LifeTests.swift in Sources */,
+				4E1A173FEBB7624F59678210 /* MembershipTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		95DC2FAA160DCD82DF22ED07 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE239CEE0D3D09BC9288163C /* LIVORA */;
+			targetProxy = BEC7FB25924812CCBCC987FC /* PBXContainerItemProxy */;
+		};
+		96A46191B53CA12ECAC96DE6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B26C46A744D9D50D52611042 /* LIVORAWidgets */;
+			targetProxy = C37FDE5A3BEFBAAC8568A3ED /* PBXContainerItemProxy */;
+		};
+		9CAED5D104A864F1BE0140C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE239CEE0D3D09BC9288163C /* LIVORA */;
+			targetProxy = 9D8987C1A5B6DEAF014C5F3E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0CA25E841FB7EB96459AE89E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LIVORA.app/LIVORA";
+			};
+			name = Release;
+		};
+		1032D18FE99F85F3B015A4FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LIVORA/LIVORA.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LIVORA/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		15D29E05BFF2225C3BC1DF2E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LIVORA;
+			};
+			name = Debug;
+		};
+		1D18D1E0C08A42C29D03FD7A /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LIVORA.app/LIVORA";
+			};
+			name = Staging;
+		};
+		3003CF0279BF4DE11CA39209 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LIVORA;
+			};
+			name = Staging;
+		};
+		30FD217C37C59BF13CF1DE21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LIVORA/LIVORA.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LIVORA/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3317FAE2BF044A08EB492B4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = LIVORAWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		54A3AA2F8B85857058AC0B47 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LIVORAWidgets/Widgets.entitlements;
+				INFOPLIST_FILE = LIVORAWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		70DA6CE042E5D874216C9F65 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = LIVORAWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Staging;
+		};
+		8596E066D9E2AD932596D33F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				API_BASE_URL = "http://localhost:3000";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		8FF2FAB6205C9B50571EDB07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LIVORAWidgets/Widgets.entitlements;
+				INFOPLIST_FILE = LIVORAWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A906B8C07B45B577C92D2307 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ui;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LIVORA;
+			};
+			name = Release;
+		};
+		AAA895DF5425C59ADDDF93CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = LIVORAWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		D588CFBE98FF4C7A3C71F7F3 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LIVORAWidgets/Widgets.entitlements;
+				INFOPLIST_FILE = LIVORAWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Staging;
+		};
+		DA60C803680CAFE3672F61F3 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				API_BASE_URL = "https://staging.livora.invalid";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Staging;
+		};
+		E740A2E3B625C6A0047785BA /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LIVORA/LIVORA.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = LIVORA/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Staging;
+		};
+		E7DBB3B8C6368CD598BF44F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				API_BASE_URL = "https://api.livora.invalid";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = en;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		EF486509EB9D486700196448 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.livora.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LIVORA.app/LIVORA";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		027088AA13A9C1714E8D7F63 /* Build configuration list for PBXNativeTarget "LIVORA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1032D18FE99F85F3B015A4FA /* Debug */,
+				30FD217C37C59BF13CF1DE21 /* Release */,
+				E740A2E3B625C6A0047785BA /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1BFE466946F388B8D1F67634 /* Build configuration list for PBXNativeTarget "LIVORAWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3317FAE2BF044A08EB492B4B /* Debug */,
+				AAA895DF5425C59ADDDF93CB /* Release */,
+				70DA6CE042E5D874216C9F65 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5DBD55CEE55391431BFE5E60 /* Build configuration list for PBXNativeTarget "LIVORAWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FF2FAB6205C9B50571EDB07 /* Debug */,
+				54A3AA2F8B85857058AC0B47 /* Release */,
+				D588CFBE98FF4C7A3C71F7F3 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7835D765FCEF4B58CFEC9352 /* Build configuration list for PBXNativeTarget "LIVORAUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15D29E05BFF2225C3BC1DF2E /* Debug */,
+				A906B8C07B45B577C92D2307 /* Release */,
+				3003CF0279BF4DE11CA39209 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE24B0590606AABD7EE9EDBF /* Build configuration list for PBXNativeTarget "LIVORATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF486509EB9D486700196448 /* Debug */,
+				0CA25E841FB7EB96459AE89E /* Release */,
+				1D18D1E0C08A42C29D03FD7A /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BB5BE3750B7B142379340278 /* Build configuration list for PBXProject "LIVORA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8596E066D9E2AD932596D33F /* Debug */,
+				E7DBB3B8C6368CD598BF44F8 /* Release */,
+				DA60C803680CAFE3672F61F3 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7039EF7A0FE7E99044DA1DBC /* Project object */;
+}

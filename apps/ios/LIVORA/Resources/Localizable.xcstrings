@@ -1,0 +1,1859 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Today": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آج"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوم"
+          }
+        }
+      }
+    },
+    "Finance": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مالیات"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المالية"
+          }
+        }
+      }
+    },
+    "Insights": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجزیہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحليلات"
+          }
+        }
+      }
+    },
+    "Wellness": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صحت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العافية"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ترتیبات"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات"
+          }
+        }
+      }
+    },
+    "Explore the demo": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نمونہ دیکھیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استكشف العرض التجريبي"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شروع کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ"
+          }
+        }
+      }
+    },
+    "Continue with Email": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ای میل سے جاری رکھیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المتابعة بالبريد الإلكتروني"
+          }
+        }
+      }
+    },
+    "One place for your money, health, habits and future.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کی رقم، صحت، عادات اور مستقبل ایک ہی جگہ۔"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أموالك وصحتك وعاداتك ومستقبلك في مكان واحد."
+          }
+        }
+      }
+    },
+    "Full name": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پورا نام"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاسم الكامل"
+          }
+        }
+      }
+    },
+    "Email address": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ای میل پتہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البريد الإلكتروني"
+          }
+        }
+      }
+    },
+    "Password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاس ورڈ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كلمة المرور"
+          }
+        }
+      }
+    },
+    "Confirm password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاس ورڈ کی تصدیق"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تأكيد كلمة المرور"
+          }
+        }
+      }
+    },
+    "Create Account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ بنائیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنشاء حساب"
+          }
+        }
+      }
+    },
+    "Forgot password?": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاس ورڈ بھول گئے؟"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسيت كلمة المرور؟"
+          }
+        }
+      }
+    },
+    "Quick Add": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فوری اندراج"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة سريعة"
+          }
+        }
+      }
+    },
+    "Safe to spend": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خرچ کے لیے دستیاب"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المتاح للإنفاق"
+          }
+        }
+      }
+    },
+    "Daily allowance": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "روزانہ بجٹ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الميزانية اليومية"
+          }
+        }
+      }
+    },
+    "Until payday": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنخواہ تک"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حتى موعد الراتب"
+          }
+        }
+      }
+    },
+    "My day": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "میرا دن"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يومي"
+          }
+        }
+      }
+    },
+    "New task": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نیا کام"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مهمة جديدة"
+          }
+        }
+      }
+    },
+    "Plan your day": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دن کی منصوبہ بندی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خطط ليومك"
+          }
+        }
+      }
+    },
+    "Customize Today": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آج کا صفحہ ترتیب دیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخصيص صفحة اليوم"
+          }
+        }
+      }
+    },
+    "Habits": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عادات"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العادات"
+          }
+        }
+      }
+    },
+    "Add a habit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عادت شامل کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة عادة"
+          }
+        }
+      }
+    },
+    "Focus": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توجہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التركيز"
+          }
+        }
+      }
+    },
+    "Water +": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پانی +"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماء +"
+          }
+        }
+      }
+    },
+    "Income": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آمدنی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الدخل"
+          }
+        }
+      }
+    },
+    "Expense": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خرچ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مصروف"
+          }
+        }
+      }
+    },
+    "Transfer": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتقلی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحويل"
+          }
+        }
+      }
+    },
+    "Salary received": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنخواہ وصول ہوئی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استلام الراتب"
+          }
+        }
+      }
+    },
+    "Amount": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المبلغ"
+          }
+        }
+      }
+    },
+    "Category": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمرہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفئة"
+          }
+        }
+      }
+    },
+    "Date": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التاريخ"
+          }
+        }
+      }
+    },
+    "History": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخچہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السجل"
+          }
+        }
+      }
+    },
+    "Import": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "درآمد"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استيراد"
+          }
+        }
+      }
+    },
+    "Review import": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "درآمد کا جائزہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة الاستيراد"
+          }
+        }
+      }
+    },
+    "Scan one receipt": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسید اسکین کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح إيصال"
+          }
+        }
+      }
+    },
+    "Choose from Files": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فائلوں سے منتخب کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر من الملفات"
+          }
+        }
+      }
+    },
+    "Review each entry": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہر اندراج دیکھیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة كل إدخال"
+          }
+        }
+      }
+    },
+    "Save": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفوظ کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ"
+          }
+        }
+      }
+    },
+    "Edit": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ترمیم"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منسوخ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
+          }
+        }
+      }
+    },
+    "Done": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مکمل"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم"
+          }
+        }
+      }
+    },
+    "Close": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بند کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إغلاق"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جاری رکھیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة"
+          }
+        }
+      }
+    },
+    "Previous": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پچھلا"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السابق"
+          }
+        }
+      }
+    },
+    "Security and privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحفظ اور رازداری"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأمان والخصوصية"
+          }
+        }
+      }
+    },
+    "Background and motion": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پس منظر اور حرکت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخلفية والحركة"
+          }
+        }
+      }
+    },
+    "Sounds and haptics": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آواز اور ارتعاش"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصوت والحس اللمسي"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ظاہری شکل"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المظهر"
+          }
+        }
+      }
+    },
+    "Personalize": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذاتی ترجیحات"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخصيص"
+          }
+        }
+      }
+    },
+    "Reminders": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یاد دہانیاں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التذكيرات"
+          }
+        }
+      }
+    },
+    "Membership": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رکنیت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العضوية"
+          }
+        }
+      }
+    },
+    "Voice entry": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آواز سے اندراج"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إدخال صوتي"
+          }
+        }
+      }
+    },
+    "How can I help?": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "میں آپ کی کیا مدد کر سکتا ہوں؟"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كيف أساعدك؟"
+          }
+        }
+      }
+    },
+    "Ask ELIO": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ELIO سے پوچھیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسأل ELIO"
+          }
+        }
+      }
+    },
+    "Send": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بھیجیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال"
+          }
+        }
+      }
+    },
+    "New": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نیا"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جديد"
+          }
+        }
+      }
+    },
+    "Start speaking": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بولنا شروع کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ التحدث"
+          }
+        }
+      }
+    },
+    "Review before saving": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محفوظ کرنے سے پہلے جائزہ لیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "راجع قبل الحفظ"
+          }
+        }
+      }
+    },
+    "Change email address": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ای میل تبدیل کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير البريد الإلكتروني"
+          }
+        }
+      }
+    },
+    "Change password": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پاس ورڈ تبدیل کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيير كلمة المرور"
+          }
+        }
+      }
+    },
+    "Delete account": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹ حذف کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الحساب"
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سائن آؤٹ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل الخروج"
+          }
+        }
+      }
+    },
+    "Health permissions": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صحت کی اجازتیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أذونات الصحة"
+          }
+        }
+      }
+    },
+    "Compact cards": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مختصر کارڈ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بطاقات مصغرة"
+          }
+        }
+      }
+    },
+    "More widgets": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مزید وجٹس"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المزيد من الأدوات"
+          }
+        }
+      }
+    },
+    "Drag to reorder": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ترتیب بدلنے کے لیے کھینچیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسحب لإعادة الترتيب"
+          }
+        }
+      }
+    },
+    "Water": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پانی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الماء"
+          }
+        }
+      }
+    },
+    "Journal": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "روزنامچہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوميات"
+          }
+        }
+      }
+    },
+    "Daily briefing": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "روزانہ خلاصہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الموجز اليومي"
+          }
+        }
+      }
+    },
+    "Goals": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اہداف"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأهداف"
+          }
+        }
+      }
+    },
+    "Saving goals": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بچت کے اہداف"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أهداف الادخار"
+          }
+        }
+      }
+    },
+    "Budgets": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بجٹ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الميزانيات"
+          }
+        }
+      }
+    },
+    "Accounts": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اکاؤنٹس"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحسابات"
+          }
+        }
+      }
+    },
+    "Tasks": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کام"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المهام"
+          }
+        }
+      }
+    },
+    "Planner": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منصوبہ بندی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المخطط"
+          }
+        }
+      }
+    },
+    "Data": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڈیٹا"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البيانات"
+          }
+        }
+      }
+    },
+    "City": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شہر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المدينة"
+          }
+        }
+      }
+    },
+    "Review": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جائزہ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مراجعة"
+          }
+        }
+      }
+    },
+    "Calendar": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کیلنڈر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقويم"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوٹس"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات"
+          }
+        }
+      }
+    },
+    "Welcome back": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خوش آمدید"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أهلاً بعودتك"
+          }
+        }
+      }
+    },
+    "Good morning": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صبح بخیر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صباح الخير"
+          }
+        }
+      }
+    },
+    "Good afternoon": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سہ پہر بخیر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طاب يومك"
+          }
+        }
+      }
+    },
+    "Good evening": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شام بخیر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مساء الخير"
+          }
+        }
+      }
+    },
+    "%lld days": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld دن"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld يومًا"
+          }
+        }
+      }
+    },
+    "No pay date": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریخ مقرر نہیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد موعد"
+          }
+        }
+      }
+    },
+    "Spending breakdown": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خرچ کی تفصیل"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفاصيل الإنفاق"
+          }
+        }
+      }
+    },
+    "Hide balances": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم چھپائیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إخفاء الأرصدة"
+          }
+        }
+      }
+    },
+    "Show balances": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم دکھائیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إظهار الأرصدة"
+          }
+        }
+      }
+    },
+    "Check-in": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کیفیت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل الحالة"
+          }
+        }
+      }
+    },
+    "Customise": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ترتیب دیں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخصيص"
+          }
+        }
+      }
+    },
+    "Backgrounds": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پس منظر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخلفيات"
+          }
+        }
+      }
+    },
+    "My profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "میری پروفائل"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملفي"
+          }
+        }
+      }
+    },
+    "Add a task": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کام شامل کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إضافة مهمة"
+          }
+        }
+      }
+    },
+    "New note": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نیا نوٹ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظة جديدة"
+          }
+        }
+      }
+    },
+    "Monthly savings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ماہانہ بچت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المدخرات الشهرية"
+          }
+        }
+      }
+    },
+    "Activate": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فعال کریں"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تفعيل"
+          }
+        }
+      }
+    },
+    "Upcoming bills": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آئندہ بل"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفواتير القادمة"
+          }
+        }
+      }
+    },
+    "Weekly spending": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ہفتہ وار خرچ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإنفاق الأسبوعي"
+          }
+        }
+      }
+    },
+    "Spent today": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آج کا خرچ"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إنفاق اليوم"
+          }
+        }
+      }
+    },
+    "Watchlist": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زیر نظر"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قائمة المتابعة"
+          }
+        }
+      }
+    },
+    "Activity": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سرگرمی"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النشاط"
+          }
+        }
+      }
+    },
+    "Savings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بچت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المدخرات"
+          }
+        }
+      }
+    },
+    "Personal notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذاتی نوٹس"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ملاحظات شخصية"
+          }
+        }
+      }
+    },
+    "Financial wellness": {
+      "extractionState": "manual",
+      "localizations": {
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مالی صحت"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصحة المالية"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

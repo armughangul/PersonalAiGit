@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="LC1-i1-qtA">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies><deployment identifier="iOS"/><plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/><capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/></dependencies>
+    <scenes><scene sceneID="co0-Da-9h2"><objects>
+        <viewController id="LC1-i1-qtA" sceneMemberID="viewController">
+            <view key="view" contentMode="scaleToFill" id="v20-6l-cwY">
+                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" image="Mark" translatesAutoresizingMaskIntoConstraints="NO" id="mk1-21-TCi">
+                        <rect key="frame" x="141.5" y="371" width="110" height="110"/>
+                        <constraints><constraint firstAttribute="width" constant="110" id="wdT-0s-Bod"/><constraint firstAttribute="height" constant="110" id="htT-0s-5rw"/></constraints>
+                    </imageView>
+                </subviews>
+                <color key="backgroundColor" red="0.032" green="0.145" blue="0.145" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                <constraints><constraint firstItem="mk1-21-TCi" firstAttribute="centerX" secondItem="v20-6l-cwY" secondAttribute="centerX" id="xcn-02-005"/><constraint firstItem="mk1-21-TCi" firstAttribute="centerY" secondItem="v20-6l-cwY" secondAttribute="centerY" id="ycn-02-005"/></constraints>
+            </view>
+        </viewController>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="orw-5d-heT" userLabel="First Responder" sceneMemberID="firstResponder"/>
+    </objects></scene></scenes>
+    <resources><image name="Mark" width="1024" height="1024"/></resources>
+</document>

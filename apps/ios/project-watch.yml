@@ -1,0 +1,10 @@
+# Optional companion configuration. Generate only when building the watch-enabled archive.
+include:
+  - project.yml
+name: LIVORACompanion
+targets:
+  LIVORA:
+    dependencies:
+      - target: LIVORAWatch
+        embed: true
+        codeSign: false

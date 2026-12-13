@@ -1,0 +1,10 @@
+# Engineering decisions
+
+- The minimum system is iOS 26 so the native glass APIs are available without compatibility shims. XcodeGen plus a checked-in project permit both direct opening and reproducible regeneration.
+- A single SwiftUI process owns the active account. Device preferences, health-related habits and journals stay local. The personal provisioning profiles did not include a registered App Group. The phone and widget share a small expiring Keychain summary. Both targets have distinct first access groups to keep credentials private. The watch app has its own build scheme. The main target has no watch build dependency.
+- Keep money in decimal form from parsing through reports. Keep currencies separate. Salary starts with a confirmed deposit. The payment date alone never adds money. See [formulas](FINANCIAL_FORMULAS.md).
+- Use two owner-scoped SwiftData snapshots in the same store so sensitive life records remain separate while one save can be atomic. This simplifies crash recovery for a personal ledger at the cost of rewriting a snapshot per edit. Benchmark and migrate to incremental models before supporting very large histories.
+- Keep PostgreSQL authoritative for synchronized state. Domain projections use a shared versioned record envelope. The [schema guide](DATABASE_SCHEMA.md) identifies differences from one writable table per entity.
+- Speak to Gemini only through the backend. Default to device rules and reviewable drafts. No document or HealthKit context is added automatically.
+- The creative reference reel was inaccessible. The public Crestly page and supplied written brief informed the visual hierarchy. Original stills with native effects avoid a continuously decoded video and paid generation. Blender 5.2.2 was available but no 3D scene was necessary.
+- Keep development mail local. Production requires separate authorization for the provider and deployment. The linked Railway service follows GitHub pushes. GitHub Actions files are stored as inactive templates. The optional manual workflow is disabled by default and intended for a separate project. This session performed no publication or purchases.

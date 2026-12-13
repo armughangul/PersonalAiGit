@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_BASE_URL</key>
+	<string>$(API_BASE_URL)</string>
+	<key>APP_ENVIRONMENT</key>
+	<string>$(CONFIGURATION)</string>
+	<key>APP_VERSION</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>app.livora.ios.refresh</string>
+	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>LIVORA AI</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>livora</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>GlanceAccessGroup</key>
+	<string>$(AppIdentifierPrefix)app.livora.glance</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Scan receipts for on-device text recognition.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Unlock your private LIVORA workspace.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Read the Apple Health metrics you select to show your trends only on this device.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Save water you log to Apple Health when you enable sharing.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Reach your configured development server.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Dictate expenses and ask ELIO questions.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Gently move the scenery with your phone when you enable depth effects.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Transcribe your spoken entries for review.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>SubscriptionProducts</key>
+	<array>
+		<string>app.livora.premium.month</string>
+		<string>app.livora.family.month</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

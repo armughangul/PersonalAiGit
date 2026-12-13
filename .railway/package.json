@@ -1,0 +1,1 @@
+{"name":"livora-infrastructure","private":true,"type":"module","scripts":{"check":"tsc --noEmit --skipLibCheck --strict --target es2022 --module nodenext railway.ts","test":"node --test config.test.mjs"},"dependencies":{"@types/node":"^24.19.5","railway":"^3.22.0","typescript":"^5.9.3"}}

@@ -1,0 +1,174 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id              String       @id @default(uuid()) @db.Uuid
+  email           String       @unique
+  name            String
+  passwordHash    String
+  termsAcceptedAt DateTime     @default(now()) @db.Timestamptz(3)
+  verifiedAt      DateTime?    @db.Timestamptz(3)
+  timezone        String       @default("UTC")
+  cursor          BigInt       @default(0)
+  createdAt       DateTime     @default(now()) @db.Timestamptz(3)
+  updatedAt       DateTime     @updatedAt @db.Timestamptz(3)
+  sessions        Session[]
+  codes           Code[]
+  records         RecordItem[]
+  operations      Operation[]
+  audit           Audit[]
+  usage           Usage[]
+
+  @@map("users")
+}
+
+model Session {
+  id         String         @id @default(uuid()) @db.Uuid
+  userId     String         @db.Uuid
+  user       User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  deviceName String
+  createdAt  DateTime       @default(now()) @db.Timestamptz(3)
+  expiresAt  DateTime       @db.Timestamptz(3)
+  revokedAt  DateTime?      @db.Timestamptz(3)
+  tokens     RefreshToken[]
+
+  @@index([userId, revokedAt, expiresAt])
+  @@map("auth_sessions")
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  sessionId String    @db.Uuid
+  session   Session   @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  digest    String    @unique
+  createdAt DateTime  @default(now()) @db.Timestamptz(3)
+  usedAt    DateTime? @db.Timestamptz(3)
+
+  @@index([sessionId])
+  @@map("refresh_tokens")
+}
+
+enum Purpose {
+  verify
+  reset
+  change
+}
+
+model Code {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  purpose   Purpose
+  digest    String
+  attempts  Int      @default(0)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  expiresAt DateTime @db.Timestamptz(3)
+
+  @@unique([userId, purpose])
+  @@map("auth_codes")
+}
+
+model RecordItem {
+  id         String      @id @default(uuid()) @db.Uuid
+  userId     String      @db.Uuid
+  user       User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recordId   String      @db.Uuid
+  kind       String
+  data       Json
+  title      String?
+  amount     Decimal?    @db.Decimal(26, 8)
+  currency   String?     @db.Char(3)
+  happenedAt DateTime?   @db.Timestamptz(3)
+  version    Int
+  cursor     BigInt
+  deleted    Boolean
+  createdAt  DateTime    @default(now()) @db.Timestamptz(3)
+  updatedAt  DateTime    @updatedAt @db.Timestamptz(3)
+  operations Operation[]
+
+  @@unique([userId, recordId])
+  @@unique([userId, cursor])
+  @@index([userId, kind, deleted, happenedAt])
+  @@map("sync_records")
+}
+
+model Operation {
+  id          String     @id @default(uuid()) @db.Uuid
+  userId      String     @db.Uuid
+  user        User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recordId    String     @db.Uuid
+  record      RecordItem @relation(fields: [userId, recordId], references: [userId, recordId], onDelete: Cascade)
+  operationId String     @db.Uuid
+  version     Int
+  digest      String
+  createdAt   DateTime   @default(now()) @db.Timestamptz(3)
+
+  @@unique([userId, operationId])
+  @@unique([userId, recordId, version])
+  @@map("sync_operations")
+}
+
+model Audit {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  event     String
+  recordId  String?  @db.Uuid
+  version   Int?
+  snapshot  Json?
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+
+  @@index([userId, recordId, createdAt])
+  @@map("audit_logs")
+}
+
+model Usage {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  model     String
+  task      String
+  tokens    Int
+  budgetUsd Decimal  @default(0) @db.Decimal(18, 6)
+  status    String
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+
+  @@index([userId, createdAt])
+  @@map("ai_usage")
+}
+
+model DefaultSetting {
+  id    String @id @default(uuid()) @db.Uuid
+  key   String @unique
+  value Json
+
+  @@map("system_defaults")
+}
+
+model MarketData {
+  id          String   @id @default(uuid()) @db.Uuid
+  symbol      String
+  source      String
+  currency    String   @db.Char(3)
+  value       Decimal  @db.Decimal(30, 10)
+  retrievedAt DateTime @db.Timestamptz(3)
+  marketDate  DateTime @db.Date
+  assumptions String
+
+  @@unique([symbol, source, marketDate])
+  @@map("market_data_cache")
+}
+
+// Aggregate deliberately has no identifiers linking spending to an individual.
+model DailyBudget {
+  id        String   @id @default(uuid()) @db.Uuid
+  day       DateTime @unique @db.Date
+  budgetUsd Decimal  @default(0) @db.Decimal(18, 6)
+
+  @@map("ai_daily_budgets")
+}
