@@ -24,7 +24,7 @@ settings:
     Staging:
       API_BASE_URL: https://staging.livora.invalid
     Release:
-      API_BASE_URL: https://api.livora.invalid
+      API_BASE_URL: https://personalaigit-production.up.railway.app
 targets:
   LIVORA:
     type: application

@@ -8,7 +8,7 @@
 
 1. Check the connected branch and environment. Use staging first. Review resource costs, backup retention and access before provisioning hosted resources. Use a dedicated, empty LIVORA database for the first deployment. Never point this service at a shared application schema.
 2. In the API service keep **Root Directory** at the repository root (`/` or blank). Leave build, pre-deploy and start overrides empty. Railway [detects the Dockerfile](https://docs.railway.com/builds/dockerfiles) at that root. Selecting `/backend` excludes it. Start with one replica because the IP rate limiter is in memory.
-3. In the same environment add or select [PostgreSQL](https://docs.railway.com/databases/postgresql). Keep the database private. Set the following variables on the **API service**. Do not copy your local .env.
+3. Open the existing API project. In the same project and environment add or select [PostgreSQL](https://docs.railway.com/databases/postgresql). Keep the database private. Set the following variables on the **API service**. Do not copy your local .env.
 
 | API variable | Value |
 | --- | --- |
@@ -28,7 +28,9 @@ Run `sh infrastructure/test-railway.sh` at the repository root with Docker runni
 
 The image builds the API with Node 24 without connecting to PostgreSQL. At startup it checks the runtime environment, applies pending Prisma migrations, inserts missing defaults and starts Node as an unprivileged user. A failure stops startup. Keep migrations backwards compatible with the previous release and review every new SQL file before pushing. Recover by restoring a compatible service build and repairing the schema forward. Never reset production data to fix a failed deploy.
 
-Once healthy, generate an HTTPS domain for the API under Networking. Confirm `GET https://YOUR-DOMAIN/api/v1/health/ready` returns HTTP 200 and `{"status":"ready"}`. Test registration and email delivery with an authorized staging mailbox. Use the HTTPS origin without `/api/v1` as the iPhone build's `API_BASE_URL`. The placeholder hosts remain in [project.yml](../apps/ios/project.yml) until a live domain is verified. The installed iPhone build does not switch endpoints automatically.
+Once healthy, generate an HTTPS domain for the API under Networking. Confirm `GET https://YOUR-DOMAIN/api/v1/health/ready` returns HTTP 200 and `{"status":"ready"}`. Test registration and email delivery with an authorized staging mailbox. Use the HTTPS origin without `/api/v1` as the iPhone build's `API_BASE_URL`. The Release configuration in [project.yml](../apps/ios/project.yml) uses the verified production origin. Regular Debug uses localhost and Staging retains a placeholder. A new endpoint requires a rebuild.
+
+If startup reports `Invalid configuration for DATABASE_URL`, check that the database and API are both visible on the same Railway canvas. References to databases in a different project cannot resolve privately. After provisioning, bind the API variable again with the private reference picker and deploy the staged change. This deployment uses `${{Postgres.DATABASE_URL}}?schema=public` for the default Prisma schema. Keep the database private and leave JWT keys unchanged.
 
 ## Alternative for a separate CLI-managed project
 

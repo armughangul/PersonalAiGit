@@ -119,21 +119,21 @@
 
 /* Begin PBXFileReference section */
 		011B9932C924DFDF8EB0E031 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		0A9222488F8FD8078BC1408C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0A9222488F8FD8078BC1408C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		0AA122217B861D235C048FB8 /* Widgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widgets.entitlements; sourceTree = "<group>"; };
 		0B67B9F3B940FFA1B4186302 /* LIVORATests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LIVORATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0EE4C041F1A8B9D4DA0E20A4 /* Lifestyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lifestyle.swift; sourceTree = "<group>"; };
 		0EF9E267934C0F91D3BDEF1D /* FinanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceTests.swift; sourceTree = "<group>"; };
-		1125AFCA9DCE5617F58DA781 /* Statement.xlsx */ = {isa = PBXFileReference; path = Statement.xlsx; sourceTree = "<group>"; };
+		1125AFCA9DCE5617F58DA781 /* Statement.xlsx */ = {isa = PBXFileReference; lastKnownFileType = file; path = Statement.xlsx; sourceTree = "<group>"; };
 		1191706B290BEDAF639F1698 /* Ledger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ledger.swift; sourceTree = "<group>"; };
 		17B2A0C10CC302156B4839B9 /* Import.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Import.swift; sourceTree = "<group>"; };
-		1AD5126AE1D999343B4094F6 /* LIVORA.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LIVORA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1AD5126AE1D999343B4094F6 /* LIVORA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LIVORA.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		217AFDC9EF17C0F96B485D3E /* PlanningViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanningViews.swift; sourceTree = "<group>"; };
 		22FD3D0C4CB1D3CCE2EF7023 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
 		26D522EC0625A23937F65884 /* ContinuityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinuityTests.swift; sourceTree = "<group>"; };
 		29BACBC5538BE03559AF090D /* LIVORA.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LIVORA.entitlements; sourceTree = "<group>"; };
 		2B64E66AFDE0CA072AF12002 /* InteractionFeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionFeedbackManager.swift; sourceTree = "<group>"; };
-		2C684079D447E61ABFBE8AD1 /* LIVORAWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LIVORAWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C684079D447E61ABFBE8AD1 /* LIVORAWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LIVORAWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		3AAFC68D3622355E31815A00 /* SharedSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedSnapshot.swift; sourceTree = "<group>"; };
 		3FD7A18E913A47F3D7D981D9 /* LifeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeTests.swift; sourceTree = "<group>"; };
 		4049880964B4207DEADF133C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -143,7 +143,7 @@
 		5B8CE850FCF53517A6776D5E /* LifeAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeAlerts.swift; sourceTree = "<group>"; };
 		6C4BF2693A86135E5DD482CB /* PlannerQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerQuery.swift; sourceTree = "<group>"; };
 		6CF919CA65024360F7F64BF7 /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
-		6E298367802D1F60BA16DBC4 /* Formula.xlsx */ = {isa = PBXFileReference; path = Formula.xlsx; sourceTree = "<group>"; };
+		6E298367802D1F60BA16DBC4 /* Formula.xlsx */ = {isa = PBXFileReference; lastKnownFileType = file; path = Formula.xlsx; sourceTree = "<group>"; };
 		6E7805167DC15C23993B65B4 /* WidgetActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetActions.swift; sourceTree = "<group>"; };
 		6FD94DF7743290A446BEEEFE /* MembershipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MembershipTests.swift; sourceTree = "<group>"; };
 		7041345D06F699D58D49E785 /* Focus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus.swift; sourceTree = "<group>"; };
@@ -154,7 +154,7 @@
 		818DD7B170774DA9F21D98D7 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
 		8AAB4D431C3DE55C8751A3CF /* Wellness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wellness.swift; sourceTree = "<group>"; };
 		8CAB133851BF0D4E15B5207A /* Entry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
-		983E5DA627EB4300570178CB /* Local.storekit */ = {isa = PBXFileReference; path = Local.storekit; sourceTree = "<group>"; };
+		983E5DA627EB4300570178CB /* Local.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Local.storekit; sourceTree = "<group>"; };
 		9AD995EB45EA70E0E71A8441 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
 		9F4966FA5E07ADFD094EAE1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A016059D53FED8C2EA10F8E9 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
@@ -725,6 +725,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LIVORA/LIVORA.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = WY693LQRAP;
 				INFOPLIST_FILE = LIVORA/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -793,6 +794,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LIVORA/LIVORA.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = WY693LQRAP;
 				INFOPLIST_FILE = LIVORA/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -820,6 +822,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LIVORAWidgets/Widgets.entitlements;
+				DEVELOPMENT_TEAM = WY693LQRAP;
 				INFOPLIST_FILE = LIVORAWidgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -919,6 +922,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LIVORAWidgets/Widgets.entitlements;
+				DEVELOPMENT_TEAM = WY693LQRAP;
 				INFOPLIST_FILE = LIVORAWidgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -965,6 +969,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = LIVORAWidgets/Widgets.entitlements;
+				DEVELOPMENT_TEAM = WY693LQRAP;
 				INFOPLIST_FILE = LIVORAWidgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -1047,6 +1052,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = LIVORA/LIVORA.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = WY693LQRAP;
 				INFOPLIST_FILE = LIVORA/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -1062,7 +1068,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				API_BASE_URL = "https://api.livora.invalid";
+				API_BASE_URL = "https://personalaigit-production.up.railway.app";
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";

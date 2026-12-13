@@ -74,11 +74,21 @@ struct Failure: LocalizedError, Sendable {
 }
 
 enum Vault {
+    // Keep local development sessions separate from each hosted API.
+    static var sessionAccount: String {
+        #if DEBUG
+            if LabConfig.parse(ProcessInfo.processInfo.environment["LIVORA_LAB"]) != nil { return "session" }
+        #endif
+        guard let origin = Bundle.main.object(forInfoDictionaryKey: "API_BASE_URL") as? String,
+            URL(string: origin)?.scheme == "https"
+        else { return "session" }
+        return "session@" + origin
+    }
     static var address: [String: Any] {
         [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: Bundle.main.bundleIdentifier ?? "livora",
-            kSecAttrAccount as String: "session",
+            kSecAttrAccount as String: sessionAccount,
         ]
     }
     static func read() -> Session? {
@@ -120,8 +130,9 @@ enum Vault {
     #if DEBUG
         private let lab: LabConfig?
         var labMode: Bool { lab != nil }
-        func labReady() async -> Bool {
-            guard labMode, let data = try? await request("health/ready", method: "GET", body: nil, token: nil)
+        func httpsReady() async -> Bool {
+            guard URL(string: base)?.scheme == "https",
+                let data = try? await request("health/ready", method: "GET", body: nil, token: nil)
             else { return false }
             return (try? JSONDecoder().decode([String: String].self, from: data))?["status"] == "ready"
         }

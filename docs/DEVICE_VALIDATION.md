@@ -15,6 +15,10 @@ The test used a wired, paired **iPhone 15 Pro Max running iOS 27.2.1**. Apple’
 
 The application wrote only Boolean results into its diagnostic file. No private user records, credentials, photos, biometric samples or health data were collected. The Mac separately ran a synthetic client through the same bridge with email registration, local OTP, verified email change, atomic replay, six deliveries of one expense and deletion. That test ran on the Mac.
 
+## Railway production check
+
+On 14 December 2026, the signed Debug build used the Release API origin as a build override. The iPhone 15 Pro Max launched the demo and verified the hosted readiness response directly with the private bridge disabled. The Mac recorded eight consecutive HTTP 200 responses over 77 seconds. This check did not submit personal data or test a live email account.
+
 ## Running another session
 
 Follow the [debug launcher guide](DEVELOPMENT_BRIDGE.md). The bridge expires after one hour. The launch environment is temporary and belongs to the launched process. A future cold launch can use the existing local workspace offline. A fresh development connection requires a new launch from the Mac. Keep using fictional accounts with the local service. Debug mail stays in the [private Mac outbox](EMAIL_SETUP.md).

@@ -46,7 +46,7 @@ Section numbers refer to [the retained brief](PRODUCT_REQUIREMENTS.md). Paths in
 | 40 | Tested | Atomic linked sync batches, conflict-aware retries, 10,000-operation queue readback, receipt field exclusion, exact replay and HTTP rollback tests | Physical network loss on two devices with live sessions |
 | 41 | Tested | Three migrations, domain constraints, zero drift, synthetic backup restore, audit and tombstone verification | Hosted recovery and retention rehearsal |
 | 42 | Tested | 106 paths, 215 operations, schema validation and generated TypeScript and Kotlin bindings both compiled. Swift end-to-end round trip | SDK clients supply their own serialization and transport |
-| 43 | Blocked by external dependency | GitHub-linked Docker build, startup migrations, container test and optional Railway IaC | Hosted database, service variables, domain and live health check |
+| 43 | In progress | GitHub-linked Railway release, private PostgreSQL, startup migrations and live readiness from Mac and iPhone | Hosted CI disabled, staging and backup validation pending |
 | 44 | Tested | Private local configuration, boot validation, placeholder example, model listing and exclusion check | Rotate the chat-supplied key, create separate hosted credentials |
 | 45 | In progress | Auth guards, owner isolation, Keychain, optional AI, private journal, deletion, export and privacy manifest | Independent assessment, legal review, retention, proxy and App Attest decisions |
 | 46 | Implemented | Verified email change, per-event feedback, briefing schedules, private toggles, quiet hours, reminder lead times, widget privacy and export | Hardware permission acceptance |

@@ -44,10 +44,8 @@
                 return ImportParser.receipt(text, currency: "PKR", calendar: .current)?.amount == 1250
             }.value
             persist()
-            if store.api.labMode {
-                results["privateHTTPS"] = await store.api.labReady()
-                persist()
-            }
+            results[store.api.labMode ? "privateHTTPS" : "hostedHTTPS"] = await store.api.httpsReady()
+            persist()
         }
 
         static func printedReceipt() -> Data {

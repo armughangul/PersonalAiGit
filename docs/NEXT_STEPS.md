@@ -1,6 +1,6 @@
 # Remaining acceptance work
 
-Start from the [feature matrix](FEATURE_MATRIX.md) and the [signed iPhone evidence](DEVICE_VALIDATION.md). The last run exercised local services only. Keep synthetic test records separate from personal data.
+Start from the [feature matrix](FEATURE_MATRIX.md) and the [signed iPhone evidence](DEVICE_VALIDATION.md). The latest device check also verified hosted HTTPS readiness. Keep synthetic test records separate from personal data.
 
 ## Device checks requiring owner participation
 
@@ -15,5 +15,5 @@ Start from the [feature matrix](FEATURE_MATRIX.md) and the [signed iPhone eviden
 - Rotate the chat-shared development [Gemini key](GEMINI_SETUP.md). Use separate environment credentials, spending ceilings and provider controls. Confirm free quota or obtain billing approval before live inference. Evaluate actual response quality with non-sensitive fixtures.
 - Use a verified domain and test mailbox for [Resend](EMAIL_SETUP.md). The private lab uses only development email. Configure a controlled HTTPS site, apple-app-site-association and signed Associated Domains to activate the tested universal-link parser.
 - Licensing and distribution rights need confirmation before using live securities feeds or commercial weather. Daily reference alerts depend on device refresh and source freshness. No automatic trading is supported.
-- Complete the [Railway checklist](RAILWAY_DEPLOYMENT.md) before pushing to the linked branch. Review staging infrastructure and backup retention, run live health and restore rehearsals, and change reserved API origins only after validation.
+- Review [Railway deployments](RAILWAY_DEPLOYMENT.md) before pushing to the linked branch. Check backup retention, rehearse an isolated restore and validate an independent staging origin.
 - Review privacy labels, security controls, data retention, consent text and product terms independently. Complete App Store Connect configuration, sandbox restore, family and billing checks before [TestFlight](TESTFLIGHT_SETUP.md). No build is approved for public distribution.
