@@ -1,0 +1,2 @@
+# PersonalAiGit
+Personal Ai Manager
