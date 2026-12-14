@@ -21,6 +21,6 @@ On 14 December 2026, the signed Debug build used the Release API origin as a bui
 
 ## Running another session
 
-Follow the [debug launcher guide](DEVELOPMENT_BRIDGE.md). The bridge expires after one hour. The launch environment is temporary and belongs to the launched process. A future cold launch can use the existing local workspace offline. A fresh development connection requires a new launch from the Mac. Keep using fictional accounts with the local service. Debug mail stays in the [private Mac outbox](EMAIL_SETUP.md).
+Regular Debug launches on a physical iPhone now use Railway without a build override. To connect to the local test server instead, follow the [debug launcher guide](DEVELOPMENT_BRIDGE.md). The bridge expires after one hour. The launch environment is temporary and belongs to the launched process. A future cold launch can use the existing local workspace offline. A fresh development connection requires a new launch from the Mac. Keep using fictional accounts with the local service. Local test mail stays in the [private Mac outbox](EMAIL_SETUP.md).
 
 Check biometric/passcode fallback, camera glare, microphone and narration, selective health access, notification arrival, Lock Screen privacy, widget and watch controls, Siri, Live Activities, silent mode, frame pacing and energy with the owner. No actual sensor sample, StoreKit charge, cloud generation or public upload was needed for this run.

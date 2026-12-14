@@ -64,28 +64,28 @@ private final class LocalProducts {}
         let model = Entitlements()
         let id = try #require(model.ids.first)
         model.products = try await Product.products(for: model.ids)
-        session.billingGracePeriodIsEnabled = true
         session.shouldEnterBillingRetryOnRenewal = true
-        session.timeRate = .oneRenewalEveryTwoSeconds
-        _ = try await session.buyProduct(identifier: id)
-        for _ in 0..<44 {
-            try await Task.sleep(for: .milliseconds(250))
-            await model.refresh()
-            if model.billing[id]?.contains("Grace period") == true { break }
+
+        // Trigger the failure explicitly. At accelerated rates, a status refresh
+        // can miss the entire grace period before StoreKit publishes the change.
+        func failRenewal(graceEnabled: Bool, expectedStatus: String) async throws {
+            session.clearTransactions()
+            session.billingGracePeriodIsEnabled = graceEnabled
+            _ = try await session.buyProduct(identifier: id)
+            try session.forceRenewalOfSubscription(productIdentifier: id)
+
+            let deadline = ContinuousClock.now + .seconds(10)
+            repeat {
+                await model.refresh()
+                if model.billing[id]?.contains(expectedStatus) == true { return }
+                try await Task.sleep(for: .milliseconds(250))
+            } while ContinuousClock.now < deadline
+            Issue.record("Expected \(expectedStatus), got \(model.billing[id] ?? "missing")")
         }
-        #expect(model.billing[id]?.contains("Grace period") == true)
+
+        try await failRenewal(graceEnabled: true, expectedStatus: "Grace period")
         #expect(model.active.contains(id))
-        session.clearTransactions()
-        session.billingGracePeriodIsEnabled = false
-        session.shouldEnterBillingRetryOnRenewal = true
-        _ = try await session.buyProduct(identifier: id)
-        for _ in 0..<44 {
-            try await Task.sleep(for: .milliseconds(250))
-            await model.refresh()
-            if model.billing[id]?.contains("Billing retry") == true { break }
-        }
-        #expect(
-            model.billing[id]?.contains("Billing retry") == true, "Status was \(model.billing[id] ?? "missing")")
+        try await failRenewal(graceEnabled: false, expectedStatus: "Billing retry")
         #expect(!model.active.contains(id))
     }
 }

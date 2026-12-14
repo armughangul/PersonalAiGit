@@ -21,6 +21,7 @@ settings:
   configs:
     Debug:
       API_BASE_URL: http://localhost:3000
+      "API_BASE_URL[sdk=iphoneos*]": https://personalaigit-production.up.railway.app
     Staging:
       API_BASE_URL: https://staging.livora.invalid
     Release:

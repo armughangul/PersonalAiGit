@@ -14,9 +14,9 @@ LIVORA is a native iPhone planner for pay cycles, day-to-day spending, goals, ha
 
 1. Open [LIVORA.xcodeproj](apps/ios/LIVORA.xcodeproj), choose the LIVORA scheme and an iPhone simulator on iOS 26 or later. Run with ⌘R.
 2. Select **Explore the demo**. The workspace is an isolated PKR example with repeated pay cycles. Use the plus in the spending card to add an expense. Ask ELIO “Aaj maine 1200 ka lunch kia” and review the proposal. Leave or reset the demo from Settings.
-3. For accounts, start the [local server and database](backend/README.md). Debug connects to localhost on port 3000. Development verification goes to a private local outbox. See [email setup](docs/EMAIL_SETUP.md).
+3. For simulator accounts in Debug, start the [local server and database](backend/README.md) on port 3000. The local server sends verification codes to a private outbox. See [email setup](docs/EMAIL_SETUP.md).
 
-On the development iPhone, see [device checks](docs/DEVICE_VALIDATION.md) and [private Mac connection](docs/DEVELOPMENT_BRIDGE.md). The session is temporary. Use a fresh launcher session after a cold start for account access. The optional [iPhone and Watch project](apps/ios/LIVORACompanion.xcodeproj) embeds the companion.
+On a physical iPhone, Debug and Release use the production Railway API by default. For local testing, follow the [private Mac connection guide](docs/DEVELOPMENT_BRIDGE.md). The override lasts only for that process. See [device checks](docs/DEVICE_VALIDATION.md). The optional [iPhone and Watch project](apps/ios/LIVORACompanion.xcodeproj) embeds the companion.
 
 ## Deploy the API
 
