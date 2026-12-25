@@ -161,3 +161,42 @@ extension Smoke {
         XCTAssertFalse(app.buttons["auth.consent"].isSelected)
     }
 }
+
+extension Smoke {
+    func testElioKeyboard() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-previewDemo", "-screen=elio"]
+        app.launch()
+        let field = app.textFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 12))
+        field.tap()
+        field.typeText("hello")
+        let keyboard = app.keyboards.firstMatch
+        XCTAssertTrue(keyboard.waitForExistence(timeout: 3))
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.08, dy: 0.23)).tap()
+        XCTAssertTrue(keyboard.waitForNonExistence(timeout: 3))
+        XCTAssertEqual((field.value as? String)?.trimmingCharacters(in: .whitespaces), "hello")
+        field.tap()
+        XCTAssertTrue(app.buttons["Hide keyboard"].waitForExistence(timeout: 3))
+        app.buttons["Hide keyboard"].tap()
+        XCTAssertTrue(keyboard.waitForNonExistence(timeout: 3))
+    }
+
+    func testElioMicrophone() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-previewDemo", "-screen=elio"]
+        app.launch()
+        let mic = app.buttons["Voice entry"]
+        XCTAssertTrue(mic.waitForExistence(timeout: 12))
+        mic.tap()
+        let start = app.buttons["Start speaking"]
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        start.tap()
+        let alert = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch
+        if alert.waitForExistence(timeout: 4) {
+            alert.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'Allow' AND label CONTAINS[c] 'Don'")).firstMatch.tap()
+        }
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'Allow Speech'")).firstMatch.waitForExistence(timeout: 6))
+        XCTAssertEqual(app.state, .runningForeground)
+    }
+}

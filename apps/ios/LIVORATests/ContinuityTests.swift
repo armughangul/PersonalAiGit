@@ -129,6 +129,23 @@ struct NavigationTests {
 }
 #if DEBUG
     @MainActor struct LocalAssistantTests {
+        @Test func elioConversationalRouting() async throws {
+            let store = Store(api: API(persist: false))
+            for prompt in ["Hello", "Salam", "Assalam o Alaikum"] {
+                let greeting = try await AIOrchestrator.answer(prompt, store: store)
+                #expect(greeting.local)
+                #expect(!greeting.text.contains("enable cloud"))
+            }
+            for prompt in ["What is the most efficient way to learn Swift?", "How does a power bank work?", "Explain budgeting for beginners"] {
+                let reply = try await AIOrchestrator.answer(prompt, store: store)
+                #expect(reply.text.contains("cloud AI"))
+            }
+            for prompt in ["Mujhe budget banana sikhao. Shuru kahan se karun?", "Budget kaise banau?", "Savings kya hoti hain?"] {
+                let reply = try await AIOrchestrator.answer(prompt, store: store)
+                #expect(reply.text.contains("upar On device"))
+                #expect(reply.proposals.isEmpty)
+            }
+        }
         @Test func spendingAndHealthStayScoped() async throws {
             let store = Store(api: API(persist: false))
             let reply = try await AIOrchestrator.answer("How much did I spend yesterday?", store: store)

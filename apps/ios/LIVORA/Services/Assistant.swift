@@ -88,10 +88,18 @@ enum LocalFoundationModelService {
 @MainActor enum AIOrchestrator {
     static func answer(_ prompt: String, store: Store) async throws -> Response {
         let q = prompt.lowercased()
-        let roman =
-            store.profile["language"] == "Roman Urdu"
-            || ["meri ", "maine ", "kitn", "kar ", "aaj ", "kia", "paise", "kahan"].contains(where: q.contains)
         func has(_ words: String...) -> Bool { words.contains(where: q.contains) }
+        let words = q.split { !$0.isLetter && !$0.isNumber }.map(String.init)
+        let phrase = words.joined(separator: " ")
+        let roman = store.profile["language"] == "Roman Urdu"
+            || !Set(words).isDisjoint(with: ["meri", "mera", "maine", "mujhe", "kar", "aaj", "kia", "kya", "paise", "kahan", "kaise", "kaisay", "sikhao", "batao", "hain", "hai", "karun"])
+            || has("kitn")
+        if ["hello", "hi", "hey", "hello elio", "hi elio", "hey elio"].contains(phrase) {
+            return Response(text: "Hi! I’m ELIO. Want to check today’s spending, plan your day or log an expense?", local: true)
+        }
+        if ["salam", "salaam", "assalam o alaikum", "assalamualaikum", "aoa"].contains(phrase) {
+            return Response(text: "Wa alaikum assalam! Aaj ka kharcha dekhna hai, koi expense likhna hai ya din ka plan banana hai?", local: true)
+        }
         let l = store.ledger
         let amount = ExpenseExtractionService.parse(q).first?.amount
         func money(_ value: Decimal) -> String { store.money(value) }
@@ -144,6 +152,18 @@ enum LocalFoundationModelService {
                     ? "No open tasks for this period." : tasks.prefix(8).map(\.title).joined(separator: "\n"),
                 local: true)
         }
+        if has(
+            "health", "wellness", "mood", "medical", "medicine", "medication", "journal", "heart", "weight",
+            "workout", "blood pressure", "diary", "blood", "diagnosis", "symptom", "hospital")
+        {
+            return Response(
+                text: "Open Wellness for private tracking. I’ve kept this question on this device.", local: true)
+        }
+        // Explanations are different from a request for ledger values or a new allocation.
+        if amount == nil, has("budget", "saving", "salary", "loan", "expense", "spending"),
+            has("sikhao", "kaise", "kaisay", "kya hot", "samjhao", "explain", "teach me", "what is a ", "how to ", "how do i ", "how can i save", "how can i reduce") {
+            return try await generalAnswer(prompt, roman: roman, store: store)
+        }
         if has("goal", "target"), !has("create", "add", "banao", "banana") {
             let goals = l.items("savings-goals")
             return Response(
@@ -152,7 +172,7 @@ enum LocalFoundationModelService {
                     : goals.prefix(6).map { "\($0.title) · \(money(l.saved($0))) of \(money($0.amount))" }.joined(
                         separator: "\n"))
         }
-        if has("net worth", "total debt", "qarz", "owe") && amount == nil {
+        if (has("net worth", "total debt", "qarz") || words.contains("owe")) && amount == nil {
             return Response(text: "Net worth · \(money(l.netWorth)). Outstanding debt · \(money(l.debt)).")
         }
         if has("what do you remember", "yaad hai") {
@@ -162,7 +182,7 @@ enum LocalFoundationModelService {
                     ? "No saved memories yet. Open Settings → ELIO and memory."
                     : remembered.joined(separator: "\n"), local: true)
         }
-        if has("budget", "allocation"), !has("daily", "today", "aaj") {
+        if !words.contains("budgeting"), has("budget", "allocation"), !has("daily", "today", "aaj") {
             let proposals = BudgetRecommendationService.propose(l)
             guard !proposals.isEmpty else {
                 return Response(
@@ -248,7 +268,9 @@ enum LocalFoundationModelService {
                     ? "Save karne se pehle har kharcha check karein." : "Review each expense before saving.",
                 proposals: expenses)
         }
-        if has("highest", "ziada", "most", "kahan") {
+        if has("highest", "ziada", "zyada", "most", "kahan"),
+            has("spend", "spent", "expense", "kharch", "pais", "cost", "category", "money")
+        {
             let report = l.report(ConversationContext.range(q, ledger: l))
             guard let top = report.categories.first, top.value > 0 else {
                 return Response(text: "No net expenses for that period.")
@@ -295,7 +317,7 @@ enum LocalFoundationModelService {
                     }.joined(separator: "\n"))
         }
         if has("brief", "morning", "evening") { return Response(text: store.brief, local: true) }
-        if has("salary", "remaining", "allowance", "spend", "budget", "baqi", "bach", "paise", "balance") {
+        if has("salary", "remaining", "allowance", "spend", "baqi", "bach", "paise", "balance") || words.contains("budget") {
             if l.days == 0 {
                 return Response(
                     text: roman
@@ -309,18 +331,20 @@ enum LocalFoundationModelService {
                     : "You have \(money(l.safe)) after bills, installments and reserves. That gives you \(money(l.daily)) a day for \(l.days) days."
             )
         }
-        if has(
-            "health", "wellness", "mood", "medical", "medicine", "medication", "journal", "heart", "weight",
-            "workout", "blood pressure", "diary", "blood", "diagnosis", "symptom", "hospital")
-        {
-            return Response(
-                text: "Open Wellness for private tracking. I’ve kept this question on this device.", local: true)
-        }
+        return try await generalAnswer(prompt, roman: roman, store: store)
+    }
+
+    private static func generalAnswer(_ prompt: String, roman: Bool, store: Store) async throws -> Response {
         guard !store.demo, store.preference("cloud") == "true" else {
+            if store.demo {
+                return Response(text: roman
+                    ? "Demo mein main aap ke sample data se jawab deta hoon. Gemini ke liye sign in kar ke Cloud AI on karein."
+                    : "The demo uses sample data on this device. Try “What can I spend today?” or sign in to use Gemini.", local: true)
+            }
             return Response(
                 text: roman
-                    ? "Main aap ka budget, bills aur kharchay check kar sakta hoon. Cloud AI band hai."
-                    : "Try a spending, bill or allowance question. For broader questions, sign in and enable cloud AI in Settings."
+                    ? "Is sawal ke liye upar On device par tap karein aur Allow cloud AI on karein."
+                    : "For this question, tap On device above and turn on Allow cloud AI to use Gemini.", local: true
             )
         }
         guard !store.masked else { throw Failure("Unmask finances to use cloud AI.") }
@@ -336,7 +360,9 @@ enum LocalFoundationModelService {
 }
 
 @MainActor @Observable final class VoiceInput {
-    private let engine = AVAudioEngine()
+    private var engine: AVAudioEngine?
+    private var runID = UUID()
+    private(set) var starting = false
     private var job: SFSpeechRecognitionTask?
     private var request: SFSpeechAudioBufferRecognitionRequest?
     private var tapped = false
@@ -344,11 +370,20 @@ enum LocalFoundationModelService {
     var transcript = ""
     var error = ""
     func start(roman: Bool) async {
+        guard !starting, !listening else { return }
+        let id = UUID()
+        runID = id
+        starting = true
+        defer { if runID == id { starting = false } }
         error = ""
         let status = await withCheckedContinuation { continuation in
-            SFSpeechRecognizer.requestAuthorization { continuation.resume(returning: $0) }
+            // Speech may call back off the main thread. Do not inherit MainActor here.
+            SFSpeechRecognizer.requestAuthorization { @Sendable status in continuation.resume(returning: status) }
         }
-        guard status == .authorized, await AVAudioApplication.requestRecordPermission() else {
+        guard runID == id, !Task.isCancelled else { return }
+        let allowed = status == .authorized ? await AVAudioApplication.requestRecordPermission() : false
+        guard runID == id, !Task.isCancelled else { return }
+        guard allowed else {
             error = "Allow Speech and Microphone in Settings, or type instead."
             return
         }
@@ -362,6 +397,9 @@ enum LocalFoundationModelService {
             let session = AVAudioSession.sharedInstance()
             try session.setCategory(.record, mode: .measurement, options: .duckOthers)
             try session.setActive(true)
+            guard session.isInputAvailable else { throw Failure("Microphone unavailable.") }
+            let engine = AVAudioEngine()
+            self.engine = engine
             let node = engine.inputNode
             let format = node.outputFormat(forBus: 0)
             guard format.sampleRate > 0, format.channelCount > 0 else { throw Failure("Microphone unavailable.") }
@@ -369,11 +407,11 @@ enum LocalFoundationModelService {
             request = req
             req.shouldReportPartialResults = true
             req.requiresOnDeviceRecognition = recognizer.supportsOnDeviceRecognition
-            job = recognizer.recognitionTask(with: req) { [weak self] result, err in
+            job = recognizer.recognitionTask(with: req) { @Sendable [weak self] result, err in
                 let sentence = result?.bestTranscription.formattedString
                 let done = result?.isFinal == true || err != nil
                 Task { @MainActor in
-                    guard let self, self.listening else { return }
+                    guard let self, self.runID == id, self.listening else { return }
                     if let sentence { self.transcript = sentence }
                     if done {
                         self.stop()
@@ -397,13 +435,16 @@ enum LocalFoundationModelService {
         node.installTap(onBus: 0, bufferSize: 1024, format: format) { buffer, _ in request.append(buffer) }
     }
     func stop() {
-        guard request != nil || listening else { return }
+        runID = UUID()
+        guard starting || engine != nil || listening else { return }
+        starting = false
         listening = false
-        engine.stop()
+        engine?.stop()
         if tapped {
-            engine.inputNode.removeTap(onBus: 0)
+            engine?.inputNode.removeTap(onBus: 0)
             tapped = false
         }
+        engine = nil
         request?.endAudio()
         job?.cancel()
         job = nil

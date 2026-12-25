@@ -36,6 +36,8 @@ struct Orb: View {
 }
 struct ElioView: View {
     @Environment(Store.self) var store
+    @FocusState private var composing: Bool
+    @State private var aiSettings = false
     @State var history = false
     @State var thread = ""
     @State var pending = [Entry]()
@@ -63,10 +65,15 @@ struct ElioView: View {
         @Bindable var store = store
         VStack(spacing: 10) {
             HStack {
-                Button("History", systemImage: "clock.arrow.circlepath") { history = true }
+                Button("History", systemImage: "clock.arrow.circlepath") { composing = false; history = true }
                 Spacer()
-                Text(store.demo || store.preference("cloud") != "true" ? "On device" : "Cloud enabled").font(
-                    .caption.bold())
+                Button {
+                    composing = false
+                    aiSettings = true
+                } label: {
+                    Label(store.demo || store.preference("cloud") != "true" ? "On device" : "Cloud enabled",
+                          systemImage: "chevron.down.circle").font(.caption.bold())
+                }.accessibilityHint("Open ELIO settings")
                 Spacer()
                 Button("New", systemImage: "square.and.pencil") { open(UUID().uuidString) }
             }.foregroundStyle(.white).font(.subheadline).disabled(busy)
@@ -74,7 +81,7 @@ struct ElioView: View {
                 ScrollView {
                     VStack(spacing: 14) {
                         Button {
-                            store.route = .voice
+                            openVoice()
                         } label: {
                             Orb(state: state)
                         }.padding(.top, 8)
@@ -146,16 +153,38 @@ struct ElioView: View {
                         }
                         Color.clear.frame(height: 1).id("bottom")
                     }
-                }.onChange(of: messages.count + pending.count) { _, _ in proxy.scrollTo("bottom") }
+                }
+                .contentShape(Rectangle())
+                .simultaneousGesture(TapGesture().onEnded { composing = false })
+                .scrollDismissesKeyboard(.interactively)
+                .onChange(of: messages.count + pending.count) { _, _ in proxy.scrollTo("bottom") }
+                .onChange(of: issue) { _, value in
+                    if !value.isEmpty { proxy.scrollTo("bottom") }
+                }
             }
             HStack {
-                Button("Voice entry", systemImage: "mic.fill") { store.route = .voice }.labelStyle(.iconOnly)
+                Button("Voice entry", systemImage: "mic.fill") { openVoice() }.labelStyle(.iconOnly)
                 TextField("Ask ELIO", text: $store.draft, axis: .vertical).lineLimit(1...5)
+                    .focused($composing)
+                if composing {
+                    Button("Hide keyboard", systemImage: "keyboard.chevron.compact.down") {
+                        composing = false
+                    }.labelStyle(.iconOnly).frame(minWidth: 40, minHeight: 40)
+                }
                 Button("Send", systemImage: "arrow.up.circle.fill") { ask() }.font(.title).labelStyle(.iconOnly)
                     .disabled(busy || store.draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
             }.padding(.horizontal).padding(.vertical, 10).background(
                 .regularMaterial, in: .rect(cornerRadius: 28))
         }.padding(.horizontal, 16).padding(.bottom, 6).navigationTitle("ELIO")
+            .sheet(isPresented: $aiSettings) {
+                NavigationStack {
+                    AISettings().toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("Done") { aiSettings = false }
+                        }
+                    }
+                }
+            }
             .sheet(isPresented: $history) {
                 ChatHistory { key in
                     open(key)
@@ -199,7 +228,14 @@ struct ElioView: View {
             append("Saved " + actual.map(\.displayName).joined(separator: ", "), user: false)
         }
     }
+    func openVoice() {
+        composing = false
+        speech.stopSpeaking(at: .immediate)
+        speaking = false
+        store.route = .voice
+    }
     func open(_ id: String) {
+        composing = false
         thread = id
         pending = []
         issue = ""
@@ -211,6 +247,7 @@ struct ElioView: View {
         if store.preference("chat") == "off" { ephemeral.append(row) } else { store.save(row) }
     }
     func ask() {
+        composing = false
         let prompt = store.draft.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !busy, !prompt.isEmpty, prompt.count <= 2000 else {
             issue = "Use 1–2,000 characters."
@@ -295,27 +332,40 @@ struct ChatHistory: View {
 struct VoiceSheet: View {
     @Environment(Store.self) var store
     @State var input = VoiceInput()
+    @FocusState private var editingTranscript: Bool
     var body: some View {
         NavigationStack {
             VStack(spacing: 18) {
                 Orb(state: input.listening ? "Listening" : "Idle")
                 Text("Speech may use Apple servers if on-device recognition is unavailable.").font(.footnote)
                 Button(input.listening ? "Stop listening" : "Start speaking") {
+                    editingTranscript = false
                     if input.listening {
                         input.stop()
                     } else {
                         Task { await input.start(roman: store.profile["language"] == "Roman Urdu") }
                     }
-                }.buttonStyle(.glassProminent)
+                }.buttonStyle(.glassProminent).disabled(input.starting)
                 if !input.error.isEmpty { Text(input.error) }
                 TextField("Edit your words", text: $input.transcript, axis: .vertical).lineLimit(2...7)
-                    .textFieldStyle(.roundedBorder)
+                    .textFieldStyle(.roundedBorder).focused($editingTranscript)
+                    .toolbar {
+                        ToolbarItemGroup(placement: .keyboard) {
+                            Spacer()
+                            Button("Done") { editingTranscript = false }
+                        }
+                    }
                 Button("Review in ELIO") {
                     store.draft = input.transcript
                     store.tab = 2
                     store.route = nil
-                }.disabled(input.transcript.isEmpty || input.listening)
+                }.disabled(input.transcript.isEmpty || input.listening || input.starting)
             }.padding().navigationTitle("Voice entry")
+                .toolbar {
+                    ToolbarItem(placement: .cancellationAction) {
+                        Button("Close") { input.stop(); store.route = nil }
+                    }
+                }
         }.onDisappear { input.stop() }
     }
 }

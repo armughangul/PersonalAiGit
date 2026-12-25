@@ -10,6 +10,7 @@ if [[ "${1:-}" != "--built" ]]; then
     -allowProvisioningUpdates DEVELOPMENT_TEAM="$DEVELOPMENT_TEAM" build
 fi
 app=.local/Device/Build/Products/Debug-iphoneos/LIVORA.app
+bundle_id="$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")"
 codesign --verify --deep --strict "$app"
 codesign -dv --verbose=4 "$app" 2>&1 | grep -x "TeamIdentifier=$DEVELOPMENT_TEAM" >/dev/null
 xcrun devicectl device install app --device "$DEVICE_ID" "$app" --timeout 120
@@ -19,4 +20,4 @@ if [[ "${USE_LAB:-}" == 1 ]]; then
   [[ "$(stat -f '%Lp' .local/bridge.json)" == 600 ]]
   export DEVICECTL_CHILD_LIVORA_LAB="$(cat .local/bridge.json)"
 fi
-xcrun devicectl device process launch --device "$DEVICE_ID" --terminate-existing --timeout 40 app.livora.ios -- "${args[@]}"
+xcrun devicectl device process launch --device "$DEVICE_ID" --terminate-existing --timeout 40 "$bundle_id" -- "${args[@]}"

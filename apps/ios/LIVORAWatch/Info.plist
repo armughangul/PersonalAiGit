@@ -23,6 +23,6 @@
 	<key>WKApplication</key>
 	<true/>
 	<key>WKCompanionAppBundleIdentifier</key>
-	<string>app.livora.ios</string>
+	<string>$(LIVORA_APP_BUNDLE_ID)</string>
 </dict>
 </plist>
